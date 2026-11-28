@@ -1,6 +1,49 @@
 [
   {
     "source": "BBC World",
+    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "published": "Sat, 28 Nov 2026 16:53:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "strike",
+      "strikes"
+    ],
+    "score": 50,
+    "priority": "MEDIUM",
+    "collected_at": "2026-11-28T17:45:18.956009+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "military",
+      "strike",
+      "terrorist"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-11-28T17:45:18.956055+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
     "published": "Sat, 28 Nov 2026 04:13:45 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
@@ -8253,36 +8296,5 @@
     "score": 35,
     "priority": "LOW",
     "collected_at": "2026-10-22T12:29:53.067521+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Two European women held captive for more than a year in Niger freed in Libya",
-    "published": "Thu, 22 Oct 2026 11:13:12 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq62y0v7434yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T12:29:53.067574+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Two killed in attack on airport in eastern Saudi Arabia, authorities say",
-    "published": "Thu, 22 Oct 2026 09:14:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqwy71ww156ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T12:29:53.067623+00:00"
   }
 ]
