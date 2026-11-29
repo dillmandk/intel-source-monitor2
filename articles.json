@@ -1,6 +1,58 @@
 [
   {
     "source": "BBC World",
+    "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+    "published": "Sun, 29 Nov 2026 00:00:53 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T03:40:55.079828+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "published": "Sat, 28 Nov 2026 23:14:55 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T03:40:55.079877+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "published": "Sat, 28 Nov 2026 20:57:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T03:40:55.080023+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
     "published": "Sat, 28 Nov 2026 16:53:20 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
@@ -8249,52 +8301,5 @@
     "score": 40,
     "priority": "MEDIUM",
     "collected_at": "2026-10-22T17:35:05.257247+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "French weekend protests to be limited to union demos only, says Macron",
-    "published": "Thu, 22 Oct 2026 15:22:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cvde8g40xx42o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257291+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Why a student protest movement is challenging 12 years of Vučić rule in Serbia",
-    "published": "Thu, 22 Oct 2026 14:33:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmq8n3v94ql3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257601+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "El Salvador's president threatens Haitian gangs over military hostages",
-    "published": "Thu, 22 Oct 2026 10:17:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq33xpjekve4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political",
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "military",
-      "hostage"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T12:29:53.067521+00:00"
   }
 ]
