@@ -1,6 +1,78 @@
 [
   {
     "source": "BBC World",
+    "title": "Israeli leadership rivals hold talks to break election deadlock",
+    "published": "Sun, 29 Nov 2026 09:15:55 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T12:42:18.118333+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Spaniards vote in general election with PM Sanchez in tight race",
+    "published": "Sun, 29 Nov 2026 08:04:28 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T12:42:18.118425+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why Spain's election is so important",
+    "published": "Sun, 29 Nov 2026 08:41:47 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T12:42:18.118638+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+    "published": "Sun, 29 Nov 2026 00:58:01 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T12:42:18.118693+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+    "published": "Sun, 29 Nov 2026 00:01:11 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-29T12:42:18.118724+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
     "published": "Sun, 29 Nov 2026 00:00:53 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
@@ -8222,84 +8294,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-10-22T17:35:05.257050+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Crowd of 50 beats foreigner to death in South Africa",
-    "published": "Thu, 22 Oct 2026 16:15:25 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yn9z3vnego?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257123+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Lula says rival should be disqualified over alleged Meta interference ahead of Brazil vote",
-    "published": "Thu, 22 Oct 2026 17:01:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6pwgve2lk5go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257173+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Teacher in Oregon shooting said she pretended to be dead to survive",
-    "published": "Thu, 22 Oct 2026 14:09:54 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqvgrmzdzgr7o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257196+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'This is despicable': Amy Acton responds to Ohio attack ad featuring her estranged mother",
-    "published": "Thu, 22 Oct 2026 16:40:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6z981l59wnwo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-22T17:35:05.257223+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Meta strikes deal to stop Mark Zuckerberg leaving California over billionaire tax",
-    "published": "Thu, 22 Oct 2026 16:16:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cky83vwnyglno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-10-22T17:35:05.257247+00:00"
   }
 ]
