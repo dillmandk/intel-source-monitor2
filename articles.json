@@ -1,6 +1,68 @@
 [
   {
     "source": "BBC World",
+    "title": "Modi revives bill to dramatically redraw India's political map",
+    "published": "Mon, 30 Nov 2026 10:07:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-30T12:21:55.052154+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+    "published": "Mon, 30 Nov 2026 09:52:09 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-11-30T12:21:55.052243+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+    "published": "Mon, 30 Nov 2026 03:06:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-11-30T12:21:55.052283+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why Senegal's president is threatening to dissolve parliament",
+    "published": "Mon, 30 Nov 2026 11:35:34 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-11-30T12:21:55.052444+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
     "published": "Sun, 29 Nov 2026 23:19:35 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
@@ -8216,69 +8278,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-23T12:49:45.526870+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Doctors tell the BBC about the targeting of Sudanese hospitals by paramilitary fighters",
-    "published": "Fri, 23 Oct 2026 11:30:32 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c8x23gegwz34o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.526958+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Hispanic voters helped bring Trump to power - in Texas, the tide may be turning",
-    "published": "Fri, 23 Oct 2026 09:23:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyqn6ejyd4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.527053+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Rubio turns to small Indian town as US faces high oil prices",
-    "published": "Fri, 23 Oct 2026 08:39:42 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3x2wnk8ejq5o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [
-      "diplomacy"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.527085+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Attack on actor Tiger Shroff is dark reminder of Bollywood's gangster past",
-    "published": "Thu, 22 Oct 2026 23:55:39 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6vgjk1lp7njo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T07:27:44.705773+00:00"
   }
 ]
