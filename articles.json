@@ -1,6 +1,243 @@
 [
   {
     "source": "BBC World",
+    "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+    "published": "Tue, 01 Dec 2026 00:21:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "soldiers",
+      "attack"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.986896+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+    "published": "Mon, 30 Nov 2026 15:46:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.986943+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "What Spain's election means for Europe",
+    "published": "Mon, 30 Nov 2026 19:23:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.986972+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+    "published": "Mon, 30 Nov 2026 17:12:42 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.986999+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "published": "Mon, 30 Nov 2026 18:41:40 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987037+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+    "published": "Mon, 30 Nov 2026 15:42:06 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987082+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "published": "Mon, 30 Nov 2026 19:37:09 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Syria"
+    ],
+    "keywords": [
+      "weapon",
+      "weapons",
+      "attack",
+      "attacks"
+    ],
+    "score": 65,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-01T02:59:21.987127+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russian tourist killed in South Africa hippo attack",
+    "published": "Mon, 30 Nov 2026 12:09:09 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987209+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+    "published": "Mon, 30 Nov 2026 12:45:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987233+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+    "published": "Tue, 01 Dec 2026 00:40:19 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987341+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Spain's likely new leader looks to his right as coalition looms",
+    "published": "Mon, 30 Nov 2026 15:36:37 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:21.987383+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions",
+    "published": "Mon, 30 Nov 2026 19:52:25 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvn0dg9yzedro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:22.237641+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+    "published": "Mon, 30 Nov 2026 14:28:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "attacks",
+      "strike",
+      "strikes"
+    ],
+    "score": 75,
+    "priority": "HIGH",
+    "collected_at": "2026-12-01T02:59:22.464910+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "US issues rare warning over risks of doing business in China",
+    "published": "Tue, 01 Dec 2026 01:55:03 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T02:59:22.776576+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Modi revives bill to dramatically redraw India's political map",
     "published": "Mon, 30 Nov 2026 10:07:27 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
@@ -8058,225 +8295,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-24T07:11:43.124711+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Australian MP's condition improves after alleged car attack",
-    "published": "Sat, 24 Oct 2026 01:55:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c670pr1ryxyno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T07:11:43.124777+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "The rise of AI election ads in US midterms campaign",
-    "published": "Sat, 24 Oct 2026 05:03:44 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm62y59zw8zko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T07:11:43.125048+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "How Brazil's changing working class is reshaping the presidential race",
-    "published": "Sat, 24 Oct 2026 05:05:44 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw80zx79nkvno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T07:11:43.125077+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Argentina drops investigation into President Milei over crypto fraud",
-    "published": "Fri, 23 Oct 2026 20:59:39 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c64g1eplpvddo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T23:33:08.979083+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Who actually controls Ukraine's access to Starlink?",
-    "published": "Fri, 23 Oct 2026 22:24:36 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cqy7lvv0lvzpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T23:33:09.326693+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "White House says the US is lifting tariffs on some Canadian goods",
-    "published": "Fri, 23 Oct 2026 20:09:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c60qk573yzz8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T20:39:31.445139+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Bodycam clip released in fatal police shooting of Mississippi one-year-old",
-    "published": "Fri, 23 Oct 2026 18:45:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wv9p0p9e3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T20:39:31.445182+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Seven shot dead by gunmen at church funeral in Jordan, officials say",
-    "published": "Fri, 23 Oct 2026 16:33:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck87zlpzny15o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T17:37:22.183140+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Oil spill washes up on UAE beaches after tanker strike",
-    "published": "Fri, 23 Oct 2026 15:30:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6rey3n974g5o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank",
-      "strike"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T17:37:22.183217+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump administration sues to block certification of upcoming Alaska election",
-    "published": "Fri, 23 Oct 2026 16:41:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c678pv4krx37o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T17:37:22.567954+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Anti-terror police investigate as one person killed in shooting near Paris",
-    "published": "Fri, 23 Oct 2026 12:47:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6ev38dj1g8zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "terrorism"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.526644+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Two Israeli soldiers killed in attack by suspected Palestinian gunmen in West Bank",
-    "published": "Fri, 23 Oct 2026 12:48:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq4g1p974wxko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "soldiers",
-      "attack"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.526717+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Denmark to ban mink farming in government U-turn",
-    "published": "Fri, 23 Oct 2026 12:17:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c59vzjm118j1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.526761+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Malawi opposition demands answers over president's prolonged stay abroad",
-    "published": "Fri, 23 Oct 2026 10:36:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmx28en5wkypo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-23T12:49:45.526870+00:00"
   }
 ]
