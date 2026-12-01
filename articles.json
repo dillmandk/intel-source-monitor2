@@ -1,6 +1,226 @@
 [
   {
     "source": "BBC World",
+    "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "published": "Tue, 01 Dec 2026 13:46:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "war",
+      "attack",
+      "extremist"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-01T20:52:18.440264+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Modi government's bills to expand parliament clear first hurdle",
+    "published": "Tue, 01 Dec 2026 13:35:54 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440316+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+    "published": "Tue, 01 Dec 2026 15:36:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440341+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+    "published": "Tue, 01 Dec 2026 17:47:29 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "war",
+      "terrorism"
+    ],
+    "score": 50,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-01T20:52:18.440374+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+    "published": "Tue, 01 Dec 2026 14:11:21 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440407+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+    "published": "Tue, 01 Dec 2026 15:58:01 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "missile",
+      "missiles",
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 100,
+    "priority": "HIGH",
+    "collected_at": "2026-12-01T20:52:18.440449+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+    "published": "Mon, 30 Nov 2026 20:30:14 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440504+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Who are Spain's People's Party and what do they stand for?",
+    "published": "Mon, 30 Nov 2026 17:08:12 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440534+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+    "published": "Tue, 01 Dec 2026 06:12:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.440582+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canada warns some public websites may go offline after AI cyber threats",
+    "published": "Tue, 01 Dec 2026 19:35:47 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.572516+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Trump given Persian-style rug with his face on it",
+    "published": "Tue, 01 Dec 2026 19:43:01 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.572610+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+    "published": "Tue, 01 Dec 2026 16:25:14 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "tank"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.831110+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Hopeful. Fearful. Spanish voters divided on poll result",
+    "published": "Mon, 30 Nov 2026 15:50:42 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cwdd1rrzqgp6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-01T20:52:18.831239+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
     "published": "Tue, 01 Dec 2026 00:21:48 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
@@ -8067,233 +8287,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-10-25T12:08:05.246855+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "El Salvador president says bodies found in Haiti are not those of hostages",
-    "published": "Sun, 25 Oct 2026 10:55:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8ly097zw1xwo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political",
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "soldiers",
-      "hostage"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T12:08:05.246938+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel to close West Bank crossings on election day as crackdown escalates",
-    "published": "Sun, 25 Oct 2026 05:15:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6y93ylpl5p2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T06:46:49.370152+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Voters in Brazil to choose between Lula and Bolsonaro's son",
-    "published": "Sat, 24 Oct 2026 23:50:02 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxp8g21j4648o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T06:46:49.370197+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Gunmen kill at least 10 villagers and loot shops in northeast Nigeria",
-    "published": "Sun, 25 Oct 2026 03:20:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq1kdlm1ze7do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T06:46:49.370248+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "The bitter row over military service that could shape Israel's future",
-    "published": "Sat, 24 Oct 2026 23:03:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg7w0x742do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [
-      "military",
-      "army"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T06:46:49.370714+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "From Russian cages to Irish sanctuary: The five-year rescue journey of Bu and Tyapa",
-    "published": "Sat, 24 Oct 2026 23:02:51 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx62y9j1zyjvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-25T06:46:49.370764+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Who are the candidates in Brazil's presidential election?",
-    "published": "Sat, 24 Oct 2026 22:08:47 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm0e0del4jewo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T23:24:14.126345+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Obama attacks Trump as he campaigns for Democrats ahead of midterm elections",
-    "published": "Sat, 24 Oct 2026 21:58:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmj6jwe1j1gjo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T23:24:14.200090+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Palestinian families displaced as Israeli forces demolish Hebron homes, local officials say",
-    "published": "Sat, 24 Oct 2026 17:21:42 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqd09k1k7532o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "soldiers"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T18:42:41.100277+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Three released without charge after fatal arson attack in Ireland",
-    "published": "Sat, 24 Oct 2026 09:38:28 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cv0ld9571511o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T15:54:33.311783+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Iran trying harder to target US personnel in Middle East, intelligence chief warns",
-    "published": "Sat, 24 Oct 2026 07:36:02 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmn8w1ddg2x9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "war",
-      "diplomatic"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T15:54:33.451301+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine says Starlink connection 'now stable' after network limits",
-    "published": "Sat, 24 Oct 2026 11:17:35 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwkg5md14j8go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "military",
-      "drone"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T12:05:23.312118+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Student movement takes Serbia's Vučić to the wire in neck-and-neck election",
-    "published": "Fri, 23 Oct 2026 23:08:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dwz311476o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-24T07:11:43.124711+00:00"
   }
 ]
