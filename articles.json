@@ -1,6 +1,195 @@
 [
   {
     "source": "BBC World",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "published": "Thu, 03 Dec 2026 14:55:41 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.147966+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+    "published": "Thu, 03 Dec 2026 16:49:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile",
+      "missiles",
+      "drone",
+      "drones",
+      "attack",
+      "attacks",
+      "strike",
+      "strikes"
+    ],
+    "score": 100,
+    "priority": "HIGH",
+    "collected_at": "2026-12-03T18:30:39.148032+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Race to form new Israeli governing coalition hit by ultimatum",
+    "published": "Thu, 03 Dec 2026 13:51:18 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.148097+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+    "published": "Thu, 03 Dec 2026 12:44:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "army"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.148176+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Trump condemns decision to strip John Wayne's name from California airport",
+    "published": "Thu, 03 Dec 2026 03:46:06 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.148261+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+    "published": "Thu, 03 Dec 2026 17:17:29 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China",
+      "NATO"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.148499+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+    "published": "Thu, 03 Dec 2026 05:11:47 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "drone",
+      "strike"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-03T18:30:39.148537+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Afghans face deportation from US despite fears for their safety",
+    "published": "Thu, 03 Dec 2026 03:32:31 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Afghanistan"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.148635+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Heavyweight great Louis given posthumous pardon by Trump",
+    "published": "Thu, 03 Dec 2026 07:57:17 GMT",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.390920+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Fort Hood attacker set for execution on Saturday as Supreme Court asked to intervene",
+    "published": "Thu, 03 Dec 2026 04:03:34 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm3rg7gpewl7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.390979+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "US Senate passes bill to compel release of more Epstein documents",
+    "published": "Wed, 02 Dec 2026 21:31:29 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-03T18:30:39.391064+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Rubio warns Ukraine war risks spreading into other countries",
     "published": "Wed, 02 Dec 2026 15:39:51 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
@@ -8136,182 +8325,5 @@
     "score": 55,
     "priority": "MEDIUM",
     "collected_at": "2026-10-27T15:52:10.809333+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "What does Israel's election mean for Gaza and the wider world?",
-    "published": "Tue, 27 Oct 2026 10:17:36 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ck240dg5n4gjo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "diplomatic"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T15:52:10.809383+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel heads to polls for pivotal election defined by security and democracy",
-    "published": "Tue, 27 Oct 2026 05:45:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3j47l4kdez4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T10:05:08.506347+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Why it could take time for a new Israeli government to form",
-    "published": "Tue, 27 Oct 2026 08:37:30 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c574p31l1l2no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T10:05:08.506575+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Jordan carries out deadly strike in Syria in retaliation for church attack",
-    "published": "Tue, 27 Oct 2026 02:40:17 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq8ezg6dy6xlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Syria"
-    ],
-    "keywords": [
-      "attack",
-      "strike"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T04:42:15.140618+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "New Zealand election 2026: What you need to know",
-    "published": "Tue, 27 Oct 2026 03:15:34 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr1exvxz8g47o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T04:42:15.552263+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Algeria to send troops to Niger in first foreign deployment since 1973",
-    "published": "Mon, 26 Oct 2026 17:00:09 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm4g14n1e5wko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "troops"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T20:05:07.082231+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel and the US are both going to the polls - the consequences will be global",
-    "published": "Mon, 26 Oct 2026 16:30:34 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crlykey9jywqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T20:05:07.082497+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "How 'Lula's Army' WhatsApp channel helped turn Brazil election around",
-    "published": "Mon, 26 Oct 2026 15:37:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwz0vg4v3ndeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "army"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T20:05:07.082526+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Alaska's Democratic Senate candidate pauses midterms campaigning after car crash",
-    "published": "Mon, 26 Oct 2026 13:53:18 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cky93gep3gyeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T20:05:07.182595+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Lula wins fourth term in dramatic Brazil election comeback",
-    "published": "Mon, 26 Oct 2026 13:54:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckm23y3mg1yyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T14:25:16.098738+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Anthropic warns of AI's 'risks to humanity' ahead of blockbuster share listing",
-    "published": "Mon, 26 Oct 2026 14:15:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq398p1wd1evo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-26T14:25:16.098831+00:00"
   }
 ]
