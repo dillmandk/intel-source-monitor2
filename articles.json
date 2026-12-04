@@ -1,6 +1,104 @@
 [
   {
     "source": "BBC World",
+    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "published": "Fri, 04 Dec 2026 07:12:22 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.253441+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "published": "Fri, 04 Dec 2026 04:22:31 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.253486+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+    "published": "Thu, 03 Dec 2026 19:10:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Syria"
+    ],
+    "keywords": [
+      "attack",
+      "strike"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.253578+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+    "published": "Thu, 03 Dec 2026 18:50:25 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.253726+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "published": "Thu, 03 Dec 2026 18:48:17 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.253958+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "Australian soldier awarded highest military honour for 'acts of gallantry' in Afghanistan",
+    "published": "Thu, 03 Dec 2026 01:06:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmvg2k2jv82vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Afghanistan",
+      "Australia"
+    ],
+    "keywords": [
+      "military",
+      "war"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T09:49:06.597604+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Tech companies issue urgent call for advanced security over AI threat",
     "published": "Thu, 03 Dec 2026 14:55:41 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
@@ -8230,100 +8328,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-28T00:00:49.630881+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "West warns of famine risk in Sudan as civil war grinds on",
-    "published": "Tue, 27 Oct 2026 15:41:46 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cj5ynkk6v3pzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T20:33:58.158377+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Donald Trump's biggest economic problem looks strangely familiar",
-    "published": "Tue, 27 Oct 2026 06:01:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg0ddz1z77o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T20:33:58.158581+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump vs Obama - which president has the star power to get out the vote?",
-    "published": "Tue, 27 Oct 2026 13:59:22 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cv0ldjez8z32o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T20:33:58.370024+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Norway and Finland leaders hold rare call with Putin",
-    "published": "Tue, 27 Oct 2026 14:23:05 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6vgj813mlelo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T15:52:10.809140+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ballon d'Or ceremony raises case of French sports journalist jailed in Algeria",
-    "published": "Tue, 27 Oct 2026 14:29:39 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2qgyqr79wo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "terrorism"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-10-27T15:52:10.809187+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Co-ordinated cattle raids kill at least 72 people in South Sudan",
-    "published": "Tue, 27 Oct 2026 12:25:14 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr3wvl9qz3v2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "war",
-      "attack",
-      "attacks"
-    ],
-    "score": 55,
-    "priority": "MEDIUM",
-    "collected_at": "2026-10-27T15:52:10.809333+00:00"
   }
 ]
