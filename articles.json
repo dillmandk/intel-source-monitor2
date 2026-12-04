@@ -1,6 +1,58 @@
 [
   {
     "source": "BBC World",
+    "title": "Five killed in explosion at Russian nuclear centre, officials say",
+    "published": "Fri, 04 Dec 2026 18:19:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "weapon",
+      "weapons"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T18:32:34.987750+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "published": "Fri, 04 Dec 2026 18:24:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "weapon"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T18:32:34.987796+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "published": "Fri, 04 Dec 2026 17:30:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-04T18:32:34.987837+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
     "published": "Fri, 04 Dec 2026 07:12:22 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
@@ -8284,49 +8336,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-28T00:00:49.493549+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: 'No clear winner' in Israel election - what happens now?",
-    "published": "Tue, 27 Oct 2026 23:27:13 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm79p5pxqey2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T00:00:49.493762+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump says US voter fraud is 'rampant' - evidence suggests it is extremely rare",
-    "published": "Tue, 27 Oct 2026 21:46:43 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckeq3vezxlx1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T00:00:49.630809+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "'You're lying' - US and Cuban officials get into shouting match at UN",
-    "published": "Tue, 27 Oct 2026 20:52:30 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ck5yn5rlz978o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T00:00:49.630881+00:00"
   }
 ]
