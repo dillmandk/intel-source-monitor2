@@ -1,6 +1,52 @@
 [
   {
     "source": "BBC World",
+    "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+    "published": "Fri, 04 Dec 2026 20:54:46 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T01:22:33.952418+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "published": "Fri, 04 Dec 2026 21:00:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "soldiers",
+      "attack"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T01:22:33.952523+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+    "published": "Fri, 04 Dec 2026 20:03:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T01:22:33.952730+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Five killed in explosion at Russian nuclear centre, officials say",
     "published": "Fri, 04 Dec 2026 18:19:52 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
@@ -8292,49 +8338,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-28T11:38:55.722298+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Barcelona fined £503 over approach for Alvarez",
-    "published": "Tue, 27 Oct 2026 21:38:20 GMT",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmpwg0lqxkd4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T11:38:55.860889+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Defeated presidential candidate Flávio Bolsonaro arrives in US after Brazil cancels his passports",
-    "published": "Wed, 28 Oct 2026 02:47:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckly0xpxp243o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T05:36:37.912526+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ex-wife of Zimbabwe's vice-president freed after collapse of attempted murder case",
-    "published": "Tue, 27 Oct 2026 21:09:12 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6e3xgq11jqlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T00:00:49.493549+00:00"
   }
 ]
