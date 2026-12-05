@@ -1,6 +1,81 @@
 [
   {
     "source": "BBC World",
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "published": "Sat, 05 Dec 2026 08:10:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Australia",
+      "Pakistan"
+    ],
+    "keywords": [
+      "attack",
+      "militant",
+      "hostage"
+    ],
+    "score": 60,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-05T09:42:15.125225+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+    "published": "Sat, 05 Dec 2026 08:54:40 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [
+      "military",
+      "attack"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T09:42:15.125301+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "published": "Sat, 05 Dec 2026 06:57:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T09:42:15.125338+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "published": "Sat, 05 Dec 2026 01:32:28 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-05T09:42:15.125618+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
     "published": "Fri, 04 Dec 2026 20:54:46 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
@@ -8280,63 +8355,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-10-28T17:25:12.750213+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel's election result is messy - here's why",
-    "published": "Wed, 28 Oct 2026 14:26:24 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c893zeknlvnno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.750403+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Watch: Moment Flávio Bolsonaro arrives in Florida",
-    "published": "Wed, 28 Oct 2026 14:58:38 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ck79pj82jp4qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.795629+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "What we know as Flávio Bolsonaro lands in US after Brazil election loss",
-    "published": "Wed, 28 Oct 2026 16:30:29 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6x29djyx7g9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.795857+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Netanyahu and Eisenkot face difficult paths to power as neither set to win majority",
-    "published": "Wed, 28 Oct 2026 10:35:13 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cjy561y4pl56o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T11:38:55.722298+00:00"
   }
 ]
