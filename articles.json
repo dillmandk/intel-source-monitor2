@@ -1,6 +1,67 @@
 [
   {
     "source": "BBC World",
+    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+    "published": "Sun, 06 Dec 2026 17:18:09 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T23:19:13.748408+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Gambian president wins third term in tight election",
+    "published": "Sun, 06 Dec 2026 18:53:33 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T23:19:13.748432+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+    "published": "Sun, 06 Dec 2026 17:18:08 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T23:19:13.748455+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: What hurdles remain before a new Israeli government forms?",
+    "published": "Sun, 06 Dec 2026 22:51:59 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T23:19:13.748706+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
     "published": "Sun, 06 Dec 2026 16:08:49 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -8309,73 +8370,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-10-29T14:41:35.964903+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "El Salvador sends 2,000 troops to Haiti to rescue four missing soldiers",
-    "published": "Thu, 29 Oct 2026 06:24:56 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck0e075n79j5o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military",
-      "troops",
-      "soldiers"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964927+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ethiopia acquires Russian fighter jets and air defence systems amid war in Tigray",
-    "published": "Thu, 29 Oct 2026 08:23:31 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw78prj801pvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "war",
-      "fighting"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964950+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Elon Musk is a 'real genius', Putin says after satellite talks with SpaceX boss",
-    "published": "Wed, 28 Oct 2026 19:15:58 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c63djl148n3eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964987+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "US conservative activists charged with unlawful voting in election stunt",
-    "published": "Thu, 29 Oct 2026 01:17:32 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c52e9vnege7eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:36.169084+00:00"
   }
 ]
