@@ -1,6 +1,54 @@
 [
   {
     "source": "BBC World",
+    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "published": "Sun, 06 Dec 2026 16:08:49 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T17:04:45.243569+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+    "published": "Sun, 06 Dec 2026 14:08:35 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T17:04:45.243656+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "published": "Sun, 06 Dec 2026 16:45:33 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T17:04:45.331406+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
     "published": "Sun, 06 Dec 2026 07:26:23 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
@@ -8329,49 +8377,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-29T14:41:36.169084+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Shock of rail tragedy gives way to sorrow and outrage in politically divided Spain",
-    "published": "Thu, 29 Oct 2026 14:08:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckn9rq8204l0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:36.394831+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Girl seriously injured in wolf attack at German wildlife park",
-    "published": "Wed, 28 Oct 2026 22:08:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c678prm55gzzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T01:41:41.109397+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Flávio Bolsonaro lands in Miami after defeat in Brazil's presidential election",
-    "published": "Wed, 28 Oct 2026 21:07:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6kglwe4lxwzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T21:52:13.734691+00:00"
   }
 ]
