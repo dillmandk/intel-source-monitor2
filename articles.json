@@ -1,6 +1,61 @@
 [
   {
     "source": "BBC World",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "published": "Sat, 05 Dec 2026 21:48:29 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "attack"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T00:30:20.300098+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Greece tax site temporarily taken offline over cyber-attack",
+    "published": "Sat, 05 Dec 2026 20:16:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T00:30:20.300260+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: What we know about attack on Pakistan mine",
+    "published": "Sat, 05 Dec 2026 22:59:01 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Pakistan"
+    ],
+    "keywords": [
+      "attack",
+      "militant"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-06T00:30:20.300359+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
     "published": "Sat, 05 Dec 2026 08:10:36 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
@@ -8305,55 +8360,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-28T21:52:13.790437+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Netanyahu's bloc leading Israel election but short of majority, partial results show",
-    "published": "Wed, 28 Oct 2026 16:59:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmdx3knq1xexo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.750112+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "How could Israel break election deadlock? Here are four scenarios",
-    "published": "Wed, 28 Oct 2026 14:30:31 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.750165+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Serbian shot dead after attacking officer outside Israeli embassy, minister says",
-    "published": "Wed, 28 Oct 2026 10:17:54 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck5ynj4eeyj2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-28T17:25:12.750213+00:00"
   }
 ]
