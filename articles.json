@@ -1,6 +1,107 @@
 [
   {
     "source": "BBC World",
+    "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+    "published": "Mon, 07 Dec 2026 13:10:26 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T16:01:59.927561+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "published": "Mon, 07 Dec 2026 10:47:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T16:01:59.927650+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+    "published": "Mon, 07 Dec 2026 11:11:22 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "India",
+      "Pakistan"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T16:01:59.927819+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+    "published": "Mon, 07 Dec 2026 07:11:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crly59jz31y0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T16:01:59.927914+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Warning ticket prices will rise if more budget airlines collapse",
+    "published": "Mon, 07 Dec 2026 09:09:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T16:01:59.928212+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "published": "Mon, 07 Dec 2026 11:38:45 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war",
+      "attack",
+      "attacks"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-07T16:02:00.408957+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Eisenkot says he's ready to form Israeli government",
     "published": "Mon, 07 Dec 2026 01:32:32 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
@@ -8282,97 +8383,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-29T23:53:19.413364+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'The city is alive': A brief peace in Kherson, but residents fear what comes next",
-    "published": "Thu, 29 Oct 2026 20:05:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l393pyrylo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "fighting"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T23:53:19.413432+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "More than 43 million ballots cast so far in midterms early voting surge",
-    "published": "Thu, 29 Oct 2026 19:50:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c30rlxkjv2yko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T23:53:19.775262+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Sir Patrick Stewart: The life of an iconic actor",
-    "published": "Thu, 29 Oct 2026 21:57:04 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6qxnlxn0n15o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T23:53:19.775308+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Sir Patrick Stewart: Actor who moved effortlessly between Star Trek and Shakespeare",
-    "published": "Thu, 29 Oct 2026 20:24:59 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cye0l23lx15o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T23:53:19.775607+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Paris suburb shooting suspect targeted people of Muslim or African appearance, prosecutor says",
-    "published": "Thu, 29 Oct 2026 19:19:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmd7qjq13prpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "terrorist"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T23:53:19.981519+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Flávio Bolsonaro calls himself 'leader of Brazil' after election loss",
-    "published": "Thu, 29 Oct 2026 14:58:28 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3x2w4109pj8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T19:54:51.416406+00:00"
   }
 ]
