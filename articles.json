@@ -1,6 +1,95 @@
 [
   {
     "source": "BBC World",
+    "title": "Eisenkot says he's ready to form Israeli government",
+    "published": "Mon, 07 Dec 2026 01:32:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T04:22:58.802190+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "published": "Mon, 07 Dec 2026 00:45:21 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "drone"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T04:22:58.802233+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "published": "Sun, 06 Dec 2026 12:09:25 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c9143m34epz2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "military",
+      "strike"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T04:22:58.802725+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+    "published": "Mon, 07 Dec 2026 01:20:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T04:22:58.802766+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "published": "Mon, 07 Dec 2026 00:28:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "South Korea",
+      "Taiwan",
+      "India"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-07T04:22:58.802791+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
     "published": "Sun, 06 Dec 2026 17:18:09 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
@@ -8285,90 +8374,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-10-29T19:54:51.416406+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Man pleads guilty to federal hate crimes charges over fatal Colorado firebombing",
-    "published": "Thu, 29 Oct 2026 18:59:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cred3e7yj8wqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "bombing"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-10-29T19:54:51.533132+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian drone attack on Ukrainian train station kills at least 14, officials say",
-    "published": "Thu, 29 Oct 2026 14:17:35 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9p8gdlz1p2ko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone",
-      "attack"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964790+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Philippine police obtain warrant to search Thomas Markle's devices",
-    "published": "Thu, 29 Oct 2026 13:25:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm0j06y3pn75o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964817+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Carney to push for closer ties at Canada-EU summit in Montreal",
-    "published": "Thu, 29 Oct 2026 12:27:31 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq8ezj7jylrzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964849+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US sanctions Rwanda's defence ministry over DR Congo conflict",
-    "published": "Thu, 29 Oct 2026 11:25:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm87zw51qw0jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "sanctions"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-29T14:41:35.964903+00:00"
   }
 ]
