@@ -1,6 +1,139 @@
 [
   {
     "source": "BBC World",
+    "title": "Far right takes power in German state for first time since World War Two",
+    "published": "Tue, 08 Dec 2026 15:00:06 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.812507+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+    "published": "Tue, 08 Dec 2026 15:16:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.812599+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+    "published": "Tue, 08 Dec 2026 09:21:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.812716+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+    "published": "Tue, 08 Dec 2026 11:35:44 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.812748+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Israel is on the verge of a new government. What next?",
+    "published": "Mon, 07 Dec 2026 19:41:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.812982+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Carney's Liberals flip two seats but lose one in Canada special elections",
+    "published": "Tue, 08 Dec 2026 11:43:07 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckz6q2wg1yg3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.931853+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
+    "published": "Tue, 08 Dec 2026 01:13:37 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-08T16:33:31.931974+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Zelensky comes to UK with 'stark warning' on Russia",
+    "published": "Mon, 07 Dec 2026 14:46:39 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "missile",
+      "missiles",
+      "war"
+    ],
+    "score": 70,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-08T16:33:32.059067+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "White House uses $300m in settlement funds for Trump's DC projects",
     "published": "Mon, 07 Dec 2026 20:59:09 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
@@ -8273,133 +8406,5 @@
     "score": 65,
     "priority": "MEDIUM",
     "collected_at": "2026-10-31T01:03:23.625502+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "G20 'family photo' cancelled after protests over presence of Russian minister",
-    "published": "Fri, 30 Oct 2026 22:11:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmd6dp2y576do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T01:03:23.625663+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Manhunt under way after Toronto CEO and family violently attacked in home invasion",
-    "published": "Fri, 30 Oct 2026 22:13:46 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6ewepng9ky5o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "invasion"
-    ],
-    "score": 45,
-    "priority": "MEDIUM",
-    "collected_at": "2026-10-31T01:03:23.883740+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Crypto giant Binance attempting to recover $6.3bn stolen in hack linked to North Korea",
-    "published": "Fri, 30 Oct 2026 21:13:14 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwe8lp7zy07zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "North Korea"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T21:36:45.117726+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Police deployed during stand-off over control of Poland's top court",
-    "published": "Fri, 30 Oct 2026 20:52:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crz9824d5e88o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T21:36:45.117798+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Pope Leo XIV becomes first pontiff to vote in a US election",
-    "published": "Fri, 30 Oct 2026 14:48:22 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckwyq2509p7xo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T17:11:10.172947+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Canada stops using 'avalanche dogs' for rescues in Rocky Mountains, stirring outrage",
-    "published": "Fri, 30 Oct 2026 17:00:32 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwdd8q8e9e9yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T17:11:10.173003+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Democratic senator blames Egypt press crackdown on US military aid decision",
-    "published": "Fri, 30 Oct 2026 15:17:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c63r529wn2vzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "NATO"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T17:11:10.173034+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Alaska Senate candidate denies knowing about alleged plot to put two Dan Sullivans on ballot",
-    "published": "Fri, 30 Oct 2026 13:46:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyq2gg1yzzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "NATO"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-30T17:11:10.173113+00:00"
   }
 ]
