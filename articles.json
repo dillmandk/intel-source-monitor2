@@ -1,6 +1,259 @@
 [
   {
     "source": "BBC World",
+    "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+    "published": "Wed, 09 Dec 2026 14:04:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196317+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "published": "Wed, 09 Dec 2026 12:49:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "war",
+      "attack",
+      "attacks"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-09T14:52:43.196363+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "published": "Wed, 09 Dec 2026 10:33:42 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "war",
+      "attack",
+      "strike"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-09T14:52:43.196390+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+    "published": "Wed, 09 Dec 2026 14:14:29 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196415+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+    "published": "Wed, 09 Dec 2026 13:08:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196437+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+    "published": "Wed, 09 Dec 2026 05:54:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-09T14:52:43.196461+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "TikTok first company to be fined under Australia's social media ban",
+    "published": "Wed, 09 Dec 2026 11:01:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196518+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+    "published": "Wed, 09 Dec 2026 09:31:05 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "attacks",
+      "strike",
+      "strikes"
+    ],
+    "score": 75,
+    "priority": "HIGH",
+    "collected_at": "2026-12-09T14:52:43.196819+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "How AfD's Ulrich Siegmund made history in Germany after election win",
+    "published": "Tue, 08 Dec 2026 16:34:44 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196842+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+    "published": "Wed, 09 Dec 2026 12:16:54 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.196929+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Who were the people killed in the bombing of this Ukraine village?",
+    "published": "Wed, 09 Dec 2026 06:09:33 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/crz9d2k9z839o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes",
+      "bombing"
+    ],
+    "score": 65,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-09T14:52:43.848733+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "What led to Indonesian Papua's deadliest riots in more than a decade?",
+    "published": "Wed, 09 Dec 2026 07:50:31 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.932429+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
+    "published": "Tue, 08 Dec 2026 23:14:18 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "army",
+      "war",
+      "diplomatic"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-09T14:52:43.932488+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+    "published": "Wed, 09 Dec 2026 06:25:30 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T14:52:43.932515+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "World on borrowed time with AI safety, Microsoft warns",
     "published": "Tue, 08 Dec 2026 17:47:05 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
@@ -8178,232 +8431,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-02T19:37:35.162549+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Democrat Stevens defends endorsement switch to Republican Rogers two days before election",
-    "published": "Mon, 02 Nov 2026 11:08:09 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c699z8v3282xo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:35.162648+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump makes fevered campaign push in final weekend before election",
-    "published": "Mon, 02 Nov 2026 04:04:28 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3j47gjx29vro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T09:15:31.892162+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Nine killed as small jet crashes on Florida street",
-    "published": "Mon, 02 Nov 2026 09:10:19 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm369yy7lw73o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T09:15:31.892215+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ryanair may freeze workers' pay and raise fares on higher fuel prices",
-    "published": "Mon, 02 Nov 2026 08:33:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr0qkve1x224o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Iran",
-      "Israel"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T09:15:31.892281+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Judge dismisses Trump administration's  lawsuit over two Dan Sullivans in Alaska election",
-    "published": "Sun, 01 Nov 2026 23:43:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g1y02jejro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T09:15:31.994486+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine air raid app apparently hacked as users receive false radiation threat, Air Force says",
-    "published": "Mon, 02 Nov 2026 01:18:27 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c51kdy1ew7zvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "air force",
-      "war"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T01:54:50.960227+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian strikes cut power to thousands in Ukraine as Kherson ceasefire ends",
-    "published": "Sun, 01 Nov 2026 21:55:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c64g1y90p71eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-01T22:41:15.165660+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israeli strikes in Gaza kill eight including child, hospitals say",
-    "published": "Sun, 01 Nov 2026 17:06:32 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmqln14rrzxvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-01T18:50:26.800536+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Armed police start patrols in Sydney after Bondi Beach attack",
-    "published": "Sun, 01 Nov 2026 17:56:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9kgj7k7ry0ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-01T18:50:26.800602+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Judge dismisses Trump's lawsuit against Wall Street Journal over Epstein birthday book",
-    "published": "Sun, 01 Nov 2026 00:41:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwr5yj2lj9myo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-01T13:51:42.517300+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Judge orders Trump administration to stop threatening US election officials",
-    "published": "Sun, 01 Nov 2026 00:27:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8qln1539y37o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-01T13:51:42.517452+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "India's opposition set to hold mega rally seeking election chief's resignation",
-    "published": "Sun, 01 Nov 2026 00:12:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c60qk92dvlwgo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-01T00:21:42.507020+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "More than 5,000 die from Ebola in DR Congo's deadliest outbreak",
-    "published": "Sat, 31 Oct 2026 15:16:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cj5ynryyep2yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T17:56:00.826739+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ethiopian PM puts ministers through military training",
-    "published": "Sat, 31 Oct 2026 14:28:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmwyv2y7g9l8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T17:56:00.826813+00:00"
   }
 ]
