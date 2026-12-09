@@ -1,6 +1,104 @@
 [
   {
     "source": "BBC World",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "published": "Tue, 08 Dec 2026 17:47:05 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.862650+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "published": "Tue, 08 Dec 2026 17:18:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "NATO"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.862762+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "What AOC's Senate run could mean for her political future",
+    "published": "Tue, 08 Dec 2026 21:24:03 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.967501+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+    "published": "Tue, 08 Dec 2026 18:04:33 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.967627+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+    "published": "Tue, 08 Dec 2026 22:09:55 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.967673+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Steven Cheung to step down as Trump's White House communications director",
+    "published": "Tue, 08 Dec 2026 22:03:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6e3dp9qpqjlo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "combat"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-09T02:08:12.967738+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Far right takes power in German state for first time since World War Two",
     "published": "Tue, 08 Dec 2026 15:00:06 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
@@ -8307,104 +8405,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-10-31T17:56:00.826813+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "CCTV and zip ties: How US mail-in votes are secured and counted",
-    "published": "Sat, 31 Oct 2026 09:16:14 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cw4g1vlj4v2jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T13:34:46.311756+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Why North Korea's 'elite' hackers are the prime suspect in major Binance hack",
-    "published": "Sat, 31 Oct 2026 02:12:19 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck9dz3v7z7v3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "cyber"
-    ],
-    "locations": [
-      "North Korea"
-    ],
-    "keywords": [
-      "hacker",
-      "hackers"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T06:58:04.805109+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Spain train disaster clouds Sánchez chances of re-election",
-    "published": "Sat, 31 Oct 2026 05:44:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmeweppr990qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T06:58:04.805171+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump's tariffs could shutter this Canadian town - its residents are fighting to save it",
-    "published": "Sat, 31 Oct 2026 02:39:25 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmly016ep243o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "fighting"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T06:58:04.805243+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Suited and booted: How Joseph Kabila went from president to rebel leader",
-    "published": "Sat, 31 Oct 2026 04:32:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr3wv311dwnlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-10-31T06:58:04.805730+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US approves sale of 500 Patriot missiles to Ukraine",
-    "published": "Sat, 31 Oct 2026 00:40:43 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "United States",
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "missile",
-      "missiles",
-      "weapon"
-    ],
-    "score": 65,
-    "priority": "MEDIUM",
-    "collected_at": "2026-10-31T01:03:23.625502+00:00"
   }
 ]
