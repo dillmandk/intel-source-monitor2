@@ -1,6 +1,69 @@
 [
   {
     "source": "BBC World",
+    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+    "published": "Wed, 09 Dec 2026 19:25:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T05:36:12.827743+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+    "published": "Wed, 09 Dec 2026 21:02:37 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T05:36:12.827778+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "ChatGPT told Tumbler Ridge mass shooter 'I'm not turning you in', alleges lawsuit",
+    "published": "Wed, 09 Dec 2026 18:20:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T05:36:12.950919+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+    "published": "Wed, 09 Dec 2026 19:12:42 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T05:36:12.951029+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
     "published": "Wed, 09 Dec 2026 14:04:52 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
@@ -8361,75 +8424,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-11-02T19:37:34.949735+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "What we know about the alert app hack in Ukraine and Russia",
-    "published": "Mon, 02 Nov 2026 14:24:25 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/crq5n6204g20o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949762+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "What are Americans voting for in this election?",
-    "published": "Mon, 02 Nov 2026 09:22:55 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cjly0p753dxxo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949798+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "If hackers can take control of a supermarket freezer, how vulnerable is other tech?",
-    "published": "Mon, 02 Nov 2026 18:25:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckpqg8lve73go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "cyber"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "hacker",
-      "hackers"
-    ],
-    "score": 45,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-02T19:37:34.949824+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Martha Stewart says she 'really screwed up' with homeless Halloween costume",
-    "published": "Mon, 02 Nov 2026 09:36:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8zxle6qq4q0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:35.162549+00:00"
   }
 ]
