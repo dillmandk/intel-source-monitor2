@@ -1,6 +1,276 @@
 [
   {
     "source": "BBC World",
+    "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "published": "Thu, 10 Dec 2026 19:23:11 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "strike"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114087+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+    "published": "Thu, 10 Dec 2026 17:31:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114186+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "published": "Thu, 10 Dec 2026 13:44:50 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114229+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "published": "Thu, 10 Dec 2026 11:25:53 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114256+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+    "published": "Thu, 10 Dec 2026 11:18:16 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114296+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "published": "Thu, 10 Dec 2026 10:10:25 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114334+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
+    "published": "Thu, 10 Dec 2026 20:21:05 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114363+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+    "published": "Thu, 10 Dec 2026 10:18:59 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114429+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+    "published": "Thu, 10 Dec 2026 06:07:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political",
+      "terrorism"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone",
+      "attack",
+      "terrorist"
+    ],
+    "score": 60,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-10T21:21:37.114487+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Nigeria demands justice after citizen is shot dead by South African police",
+    "published": "Thu, 10 Dec 2026 12:14:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114527+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "How much crime is there on the New York City subway?",
+    "published": "Thu, 10 Dec 2026 16:46:44 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114750+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "What can Germany's far-right AfD do with its new power in east?",
+    "published": "Thu, 10 Dec 2026 16:12:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114807+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+    "published": "Thu, 10 Dec 2026 00:28:17 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.114833+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "President Trump is now an FBI Special Agent. What does that mean?",
+    "published": "Thu, 10 Dec 2026 18:59:39 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.248643+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+    "published": "Thu, 10 Dec 2026 00:00:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.248935+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Highest civilian deaths in Ukraine since 2022, UN says",
+    "published": "Wed, 09 Dec 2026 19:35:58 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "invasion"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-10T21:21:37.376909+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
     "published": "Wed, 09 Dec 2026 19:25:51 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
@@ -8153,276 +8423,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-03T08:41:13.941231+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Asian Cup postponed in wake of attacks on Saudi Arabia",
-    "published": "Tue, 03 Nov 2026 07:15:17 GMT",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6y0e79yjg44o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T08:41:13.941348+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "'We grew up around this historic Delhi mosque - now we have been forced out'",
-    "published": "Tue, 03 Nov 2026 00:20:50 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwp9gljmp3kdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T08:41:14.429040+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Man and boy arrested after allegedly attacking One Nation volunteer with bat",
-    "published": "Tue, 03 Nov 2026 03:30:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwly3jd27m9xo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T08:41:14.429098+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Thousands of European troops to rehearse Ukraine deployment in event of peace",
-    "published": "Tue, 03 Nov 2026 00:07:05 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm3wv085ne6po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "troops",
-      "offensive"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-03T01:47:49.158677+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "North Korea denies being behind record $6.3bn Binance hack",
-    "published": "Tue, 03 Nov 2026 01:23:03 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6rey4v53exgo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "North Korea"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T01:47:49.158790+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Man guilty of stealing cash from farm owned by South African president",
-    "published": "Mon, 02 Nov 2026 20:08:51 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgrvpk4l6eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T01:47:49.158814+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump to remove Rwanda and South Africa from US trade deal",
-    "published": "Mon, 02 Nov 2026 19:33:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9j346xg0mkvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "sanctions"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T01:47:49.158869+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Indonesia's toxic haze is giving its neighbours a political headache",
-    "published": "Mon, 02 Nov 2026 23:02:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3dxwzjn2gw8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T01:47:49.159230+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian bombing kills 24 people at Ukraine aid centre, Kyiv says",
-    "published": "Mon, 02 Nov 2026 19:37:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cjy56dndlyz0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "bombing"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949154+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Fake nuclear warning from hacked app sparks unease but not panic in Ukraine",
-    "published": "Mon, 02 Nov 2026 18:34:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwx28mngxz8do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war",
-      "attack",
-      "attacks"
-    ],
-    "score": 55,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-02T19:37:34.949203+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Shop freezers in seven European countries hit by cyber-attack",
-    "published": "Mon, 02 Nov 2026 17:38:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq1kd1nee80eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949234+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Fighting returns to Kherson region after longest Ukraine war ceasefire",
-    "published": "Mon, 02 Nov 2026 17:33:19 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckg5jlyp66jzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "war",
-      "fighting"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949265+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Dutch police offer record €2m reward in hunt for drug lord",
-    "published": "Mon, 02 Nov 2026 17:29:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckly0v2q2yxlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949304+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Five arrested after South African farmer shot and tortured",
-    "published": "Mon, 02 Nov 2026 10:48:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g13z0px8yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949335+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Uganda begins withdrawing troops from Somalia after 20 years",
-    "published": "Mon, 02 Nov 2026 12:05:34 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8zxlqxwed4do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "troops",
-      "militant"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949416+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'All this food is now useless': Piles of rubbish after shop freezers hit by cyber-attack",
-    "published": "Mon, 02 Nov 2026 17:34:58 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cmwyvrgk9p0ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-02T19:37:34.949735+00:00"
   }
 ]
