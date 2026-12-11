@@ -1,6 +1,149 @@
 [
   {
     "source": "BBC World",
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "published": "Fri, 11 Dec 2026 09:53:07 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555068+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "published": "Fri, 11 Dec 2026 00:12:22 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555126+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+    "published": "Fri, 11 Dec 2026 00:42:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [
+      "treaty"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555162+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "published": "Thu, 10 Dec 2026 23:43:05 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555193+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+    "published": "Fri, 11 Dec 2026 03:11:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political",
+      "cyber"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "attack",
+      "attacks",
+      "cyber attack"
+    ],
+    "score": 60,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-11T11:04:44.555279+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "published": "Thu, 10 Dec 2026 22:12:55 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555524+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "published": "Fri, 11 Dec 2026 08:02:42 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.555624+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "What Russians wanted to know from Putin at his press conference",
+    "published": "Thu, 10 Dec 2026 20:06:57 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm174yprwr4eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-11T11:04:44.911887+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
     "published": "Thu, 10 Dec 2026 19:23:11 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
@@ -8296,132 +8439,5 @@
     "score": 40,
     "priority": "MEDIUM",
     "collected_at": "2026-11-03T16:39:02.401315+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Europe on alert after supermarket freezers hit by cyber-attacks in 10 countries",
-    "published": "Tue, 03 Nov 2026 13:55:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwy8lm1m59mvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T16:39:02.401372+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US urges Venezuela to release remaining political prisoners",
-    "published": "Tue, 03 Nov 2026 12:09:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxg5jln586pno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T16:39:02.401402+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump targets midterm voters with final campaign speech at Reflecting Pool",
-    "published": "Mon, 02 Nov 2026 23:02:09 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6m2dg0d7e8ko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T16:39:02.701380+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "How to follow the US midterm elections on the BBC",
-    "published": "Tue, 03 Nov 2026 07:55:34 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck9dzg5eq926o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T16:39:02.701481+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "UK meat industry hit by cyber-attack which targeted European supermarket freezers",
-    "published": "Tue, 03 Nov 2026 13:07:00 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckq6ndq8l6v0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T16:39:02.894343+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Americans head to the polls for elections that could define Trump's closing chapter",
-    "published": "Tue, 03 Nov 2026 05:00:43 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq2d6k4r5n9ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T08:41:13.941151+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US strikes Iran ahead of midterm elections",
-    "published": "Tue, 03 Nov 2026 03:39:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx240mrm3g8vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "attack",
-      "attacks",
-      "strike",
-      "strikes"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-03T08:41:13.941196+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Supreme Court rejects Trump's request to stop California counting disputed votes",
-    "published": "Tue, 03 Nov 2026 03:32:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm5ynekkn5qko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-03T08:41:13.941231+00:00"
   }
 ]
