@@ -1,6 +1,100 @@
 [
   {
     "source": "BBC World",
+    "title": "Belgium's prime minister resigns after failed budget negotiations",
+    "published": "Sat, 12 Dec 2026 19:03:04 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-12T19:42:33.784177+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+    "published": "Sat, 12 Dec 2026 12:44:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "attack",
+      "attacks",
+      "strike"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-12T19:42:33.784224+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "published": "Sat, 12 Dec 2026 13:56:31 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-12T19:42:33.784257+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "cyber"
+    ],
+    "locations": [],
+    "keywords": [
+      "data breach"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-12T19:42:33.784325+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+    "published": "Fri, 11 Dec 2026 19:32:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-12T19:42:33.784390+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+    "published": "Sat, 12 Dec 2026 03:26:49 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-12T19:42:33.784674+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
     "published": "Fri, 11 Dec 2026 22:21:56 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
@@ -8354,100 +8448,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-04T09:31:26.109054+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Florida Republicans fend off Democrats as state elects first black governor",
-    "published": "Wed, 04 Nov 2026 07:12:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9146d88pl32o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.109102+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Weapon or wine bottle? China disputes reports of artillery shell in Papua New Guinea",
-    "published": "Wed, 04 Nov 2026 03:46:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm0qkxzv3j99o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "artillery",
-      "weapon"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.109170+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Four tankers destroyed by naval mines in Strait of Hormuz, Iran's IRGC says",
-    "published": "Wed, 04 Nov 2026 07:17:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6d934npl9y8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.109239+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "How America voted in maps and charts",
-    "published": "Wed, 04 Nov 2026 07:24:59 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm4g1j0n92qdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.109332+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Key moments from a night of midterm election firsts",
-    "published": "Wed, 04 Nov 2026 09:01:40 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmr4y92rgd9po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.109356+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Watch: Key moments from the US midterm election results",
-    "published": "Wed, 04 Nov 2026 07:23:10 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cq3dj7xn2xvko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T09:31:26.138239+00:00"
   }
 ]
