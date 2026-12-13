@@ -1,6 +1,55 @@
 [
   {
     "source": "BBC World",
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "published": "Sun, 13 Dec 2026 20:59:41 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-13T23:55:02.353422+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+    "published": "Sun, 13 Dec 2026 11:33:40 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-13T23:55:02.353478+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Should India's bank customers be worried about their money?",
+    "published": "Sun, 13 Dec 2026 23:34:11 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-13T23:55:02.353803+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Escaped tiger recaptured alive in India after a week on loose",
     "published": "Sun, 13 Dec 2026 02:25:54 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
@@ -8403,53 +8452,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-04T17:31:10.507854+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Rwanda's army team removed from Africa league after US sanctions, NBA says",
-    "published": "Wed, 04 Nov 2026 11:46:09 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c699zdx9knmpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "army",
-      "sanctions"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507889+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Five reasons why Republicans lost so badly",
-    "published": "Wed, 04 Nov 2026 12:44:19 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqkgjvr00zmyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.754497+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "EU rules on Artificial Intelligence devices will apply in NI",
-    "published": "Wed, 04 Nov 2026 14:10:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8x23zqxwdlro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.988872+00:00"
   }
 ]
