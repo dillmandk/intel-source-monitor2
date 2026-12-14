@@ -1,6 +1,215 @@
 [
   {
     "source": "BBC World",
+    "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "published": "Mon, 14 Dec 2026 11:03:53 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396441+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Burnham says he will call out Putin if he joins G20 via video",
+    "published": "Mon, 14 Dec 2026 09:15:49 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396479+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+    "published": "Mon, 14 Dec 2026 10:00:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396513+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+    "published": "Mon, 14 Dec 2026 12:38:03 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "soldiers",
+      "army",
+      "drone",
+      "attack",
+      "attacks",
+      "strike"
+    ],
+    "score": 95,
+    "priority": "HIGH",
+    "collected_at": "2026-12-14T13:40:12.396539+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+    "published": "Mon, 14 Dec 2026 12:36:25 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396565+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+    "published": "Mon, 14 Dec 2026 10:55:44 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396588+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Trump to host new Israeli PM in Florida next week",
+    "published": "Mon, 14 Dec 2026 05:17:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396610+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Scores killed as earthquake strikes mountainous Chinese region",
+    "published": "Mon, 14 Dec 2026 09:19:52 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-14T13:40:12.396707+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bondi surf lifesavers reflect on first anniversary of shooting",
+    "published": "Mon, 14 Dec 2026 01:45:17 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396743+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+    "published": "Mon, 14 Dec 2026 00:28:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.396796+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Family of chef killed in attack on NYC subway call for unity",
+    "published": "Sun, 13 Dec 2026 19:22:18 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.567001+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "published": "Mon, 14 Dec 2026 01:08:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-14T13:40:12.567065+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
     "published": "Sun, 13 Dec 2026 20:59:41 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
@@ -8249,208 +8458,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-05T11:25:37.294823+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "How voter shifts in Texas helped elect a Democratic senator and governor",
-    "published": "Wed, 04 Nov 2026 20:21:14 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cmy4xz081kxyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "NATO"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.294869+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Italian chef fired after refusing to put pineapple on pizza",
-    "published": "Thu, 05 Nov 2026 07:56:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx4g1qy6gq9mo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "offensive"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.639588+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Could Democrats in Congress end the war in Iran?",
-    "published": "Wed, 04 Nov 2026 22:14:41 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cqg7xkv1rze1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T03:23:32.404461+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Mother and daughter die after suspected grizzly bear attack in Canada",
-    "published": "Wed, 04 Nov 2026 23:50:40 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqvgry8k5d01o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T03:23:32.404586+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine says bodycam video shows deadly Russian double-tap bombing",
-    "published": "Wed, 04 Nov 2026 22:48:43 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "bombing"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-04T22:52:46.008444+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump's loss limits powers at home, but it will likely be different abroad",
-    "published": "Wed, 04 Nov 2026 18:35:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crkg7wj8g201o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T22:52:46.043528+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Elon Musk's millions failed to deliver Republican wins in fierce midterms",
-    "published": "Wed, 04 Nov 2026 21:41:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cv8ez3p3ge5ko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T22:52:46.043567+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'This is a disaster': Angry Republicans blame Trump for midterms defeat",
-    "published": "Wed, 04 Nov 2026 13:33:30 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6x29rr8djy3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507674+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "French blood storage impacted by freezer hacks as theories swirl about culprits",
-    "published": "Wed, 04 Nov 2026 16:26:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8vgxyvz6y9ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "cyber"
-    ],
-    "locations": [],
-    "keywords": [
-      "hacker",
-      "hackers"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507725+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'Most difficult days of my life' for keeper Owono",
-    "published": "Wed, 04 Nov 2026 16:40:38 GMT",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6zxjz40l280o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507749+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel's president begins consultations with parties after election deadlock",
-    "published": "Wed, 04 Nov 2026 16:18:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6z98z5z91ppo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507772+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Zelensky gives Melania Trump Ukraine's highest award after Oleshky ceasefire",
-    "published": "Wed, 04 Nov 2026 15:01:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm87zvpzwq0no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-04T17:31:10.507854+00:00"
   }
 ]
