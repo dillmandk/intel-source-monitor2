@@ -1,6 +1,184 @@
 [
   {
     "source": "BBC World",
+    "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "published": "Tue, 15 Dec 2026 10:24:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.981905+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "published": "Tue, 15 Dec 2026 04:05:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "United States",
+      "India"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.981962+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "published": "Mon, 14 Dec 2026 23:27:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982004+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+    "published": "Tue, 15 Dec 2026 07:53:08 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982033+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "South Africa's poet laureate Wally Serote dies aged 82",
+    "published": "Tue, 15 Dec 2026 10:53:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982072+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Judge throws out classified leak case against former FBI boss James Comey",
+    "published": "Tue, 15 Dec 2026 02:06:56 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982114+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Diplomacy and Trump branding collide at G20 summit",
+    "published": "Mon, 14 Dec 2026 21:38:18 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "diplomacy"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982214+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+    "published": "Mon, 14 Dec 2026 23:08:01 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:48.982284+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+    "published": "Mon, 14 Dec 2026 22:25:15 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:49.047878+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Trade wars, real wars and the economics of the G20",
+    "published": "Mon, 14 Dec 2026 15:44:55 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:49.048092+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Kremlin 'categorically rejects' UK energy grid attack claim",
+    "published": "Mon, 14 Dec 2026 12:28:16 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "United Kingdom"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-15T10:59:49.101368+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
     "published": "Mon, 14 Dec 2026 11:03:53 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
@@ -8290,173 +8468,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-06T00:00:39.394627+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Delhi's toxic winter air is back - is the Indian capital prepared for pollution?",
-    "published": "Thu, 05 Nov 2026 23:16:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm78p0n09q3xo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T00:00:39.394693+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Canada's federal budget includes billions for sovereignty and tackling homelessness",
-    "published": "Thu, 05 Nov 2026 22:40:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr87r8pjlvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T00:00:39.624062+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Inside Mississippi's ballot counting in tight Senate race",
-    "published": "Thu, 05 Nov 2026 20:31:38 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cmj477d0dyxqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T00:00:39.624106+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Hoax bomb threats target European airlines and airports for second time in a week",
-    "published": "Thu, 05 Nov 2026 17:39:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqg08nz3pqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T18:55:22.803563+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Paraguay President Santiago Peña resigns after bank collapse",
-    "published": "Thu, 05 Nov 2026 17:40:40 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6p9g39vln3yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T18:55:22.803660+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Vance walks Trump tightrope with scathing election critique blaming Iran war",
-    "published": "Thu, 05 Nov 2026 03:47:56 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crz98zqkz7z0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.105657+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "France gears up for strikes and protests as unions promise national mobilisation",
-    "published": "Thu, 05 Nov 2026 10:26:03 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckx2qzv835pgo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-05T11:25:37.105732+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Pope Leo hosts Bob Dylan at official residence in Rome",
-    "published": "Thu, 05 Nov 2026 02:09:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm0e035n13ylo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.105796+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Was an Italian chef really fired over refusal to put pineapple on pizza?",
-    "published": "Thu, 05 Nov 2026 10:33:21 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cmvg9yy8wpweo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "offensive"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.105892+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Food, fuel and taxes – can the Democrats do anything to ease cost of living pressures?",
-    "published": "Thu, 05 Nov 2026 06:01:05 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck1ex50x5q46o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.294591+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "With Congress flipped, what does Trump do next?",
-    "published": "Wed, 04 Nov 2026 22:50:15 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cwkg5xmlpj4jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-05T11:25:37.294823+00:00"
   }
 ]
