@@ -1,6 +1,111 @@
 [
   {
     "source": "BBC World",
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "published": "Wed, 16 Dec 2026 20:46:34 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Israel",
+      "Syria"
+    ],
+    "keywords": [
+      "military",
+      "artillery"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:50.998594+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+    "published": "Wed, 16 Dec 2026 19:26:16 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:50.998740+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Latvian security guard jailed for spying for Russia",
+    "published": "Wed, 16 Dec 2026 22:15:30 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:50.998817+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+    "published": "Wed, 16 Dec 2026 16:02:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:50.998869+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+    "published": "Wed, 16 Dec 2026 21:30:21 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:51.172320+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
+    "published": "Wed, 16 Dec 2026 17:44:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "fighting"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T22:58:51.172414+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
     "published": "Wed, 16 Dec 2026 15:24:44 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
@@ -8394,108 +8499,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-07T22:01:28.181605+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "What we know about Krakow mass shooting so far",
-    "published": "Sat, 07 Nov 2026 17:48:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmd7q15drwgeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T18:13:37.351254+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "No clear winner after tight New Zealand general election",
-    "published": "Sat, 07 Nov 2026 15:56:28 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewev11g1e0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T18:13:37.351293+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Houthis say at least 25 killed in Saudi air strike",
-    "published": "Sat, 07 Nov 2026 17:09:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c65yn1v99ypmo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike",
-      "fighting"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T18:13:37.351317+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Italian foreign minister says hackers leaked his personal data",
-    "published": "Sat, 07 Nov 2026 16:50:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr20wvge32j3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political",
-      "cyber"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "hacker",
-      "hackers"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T18:13:37.351410+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine's power network suffers further damage after fresh Russian strikes",
-    "published": "Sat, 07 Nov 2026 12:49:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm4g1nq8158po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "attacks",
-      "strike",
-      "strikes"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-07T13:22:31.475322+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "New Zealand election 'too close to call' - so who will be next PM?",
-    "published": "Sat, 07 Nov 2026 12:40:38 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6kgl7m1g9m1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T13:22:32.240233+00:00"
   }
 ]
