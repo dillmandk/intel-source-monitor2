@@ -1,6 +1,127 @@
 [
   {
     "source": "BBC World",
+    "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+    "published": "Wed, 16 Dec 2026 15:24:44 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.702228+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "published": "Wed, 16 Dec 2026 14:22:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.702311+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+    "published": "Wed, 16 Dec 2026 07:38:40 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "sanctions"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.702364+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+    "published": "Wed, 16 Dec 2026 02:42:29 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.702800+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+    "published": "Wed, 16 Dec 2026 06:09:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "weapon",
+      "weapons"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.702879+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Divisions over Ukraine overshadow Trump's G20 summit",
+    "published": "Wed, 16 Dec 2026 02:02:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmn80wx6p4x6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "United States",
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.803556+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+    "published": "Wed, 16 Dec 2026 14:30:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-16T15:55:12.803683+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
     "published": "Wed, 16 Dec 2026 04:49:00 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
@@ -8376,111 +8497,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-07T13:22:32.240233+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Paraguay's President Santiago Peña impeached and arrested",
-    "published": "Sat, 07 Nov 2026 03:25:00 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c68jzzvjgdy9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T06:19:07.912512+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "With Stephen Miller pick, Trump readies for a battle",
-    "published": "Fri, 06 Nov 2026 23:24:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crp3gg2z171go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T00:19:55.807414+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "An Indian film that nobody would release is finally a hit - 18 awards later",
-    "published": "Fri, 06 Nov 2026 22:59:54 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly334rem5do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-07T00:19:56.301052+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "AI stocks climb after trillions wiped from market values",
-    "published": "Fri, 06 Nov 2026 19:37:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c35ynnpzdq51o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T20:34:50.462093+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Four midterms takeaways for 2028 White House race",
-    "published": "Fri, 06 Nov 2026 16:12:22 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq1m41n3v7mmo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T20:34:50.462134+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Dozens of Democrats eyeing 2028 presidential run, says former Obama aide",
-    "published": "Fri, 06 Nov 2026 16:51:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx8dzzy8n713o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T20:34:50.462221+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian extremist group denies sending hoax bomb threats",
-    "published": "Fri, 06 Nov 2026 12:51:38 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm2d66n0lx1yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "terrorism"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "extremist"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-06T14:37:11.432958+00:00"
   }
 ]
