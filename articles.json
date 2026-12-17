@@ -1,6 +1,50 @@
 [
   {
     "source": "BBC World",
+    "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+    "published": "Thu, 17 Dec 2026 18:26:09 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T20:47:43.561415+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Here's what's next for Trump after the House overrides his Epstein veto",
+    "published": "Thu, 17 Dec 2026 17:48:48 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T20:47:43.828996+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Watch: Republicans and Democrats slam Trump's Epstein veto",
+    "published": "Thu, 17 Dec 2026 18:19:16 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c8r4ggdnvep4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T20:47:43.829183+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
     "published": "Thu, 17 Dec 2026 11:20:14 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -8463,54 +8507,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-10T03:27:19.490784+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump says Iran war is 'effectively over' militarily with further strikes unlikely",
-    "published": "Tue, 10 Nov 2026 02:38:00 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq5yny4nl2d3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "war",
-      "strike",
-      "strikes"
-    ],
-    "score": 60,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-10T03:27:19.550570+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump questions midterm elections integrity after previously accepting results",
-    "published": "Mon, 09 Nov 2026 17:47:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck79p9350zp9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T20:59:42.727917+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Republican congressman to force impeachment vote on Defence Secretary Hegseth",
-    "published": "Mon, 09 Nov 2026 20:23:14 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwr5y58jjp8ro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T20:59:42.727982+00:00"
   }
 ]
