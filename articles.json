@@ -1,6 +1,102 @@
 [
   {
     "source": "BBC World",
+    "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+    "published": "Thu, 17 Dec 2026 11:20:14 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:25.952103+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "published": "Thu, 17 Dec 2026 15:55:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:25.952169+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+    "published": "Thu, 17 Dec 2026 13:52:29 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:25.952246+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "published": "Thu, 17 Dec 2026 14:42:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [
+      "tank",
+      "attack"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:25.952301+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "US population grows at lowest rate since records began, as more people leave than enter",
+    "published": "Thu, 17 Dec 2026 16:27:47 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:26.080115+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+    "published": "Thu, 17 Dec 2026 12:42:13 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T16:36:26.281773+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
     "published": "Thu, 17 Dec 2026 05:13:55 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
@@ -8416,98 +8512,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-09T20:59:42.727982+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Drone delivers food to chimpanzee cut off by flooding",
-    "published": "Mon, 09 Nov 2026 18:03:07 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6wyrykl9vl7o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "drone"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T20:59:42.775773+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "What we know about Trump replacing Susie Wiles with Stephen Miller",
-    "published": "Fri, 06 Nov 2026 22:47:02 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cvze442wdl75o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T20:59:42.776021+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Khawaja 100% accurate on ball-tampering - Warner",
-    "published": "Mon, 09 Nov 2026 09:21:09 GMT",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c5wyry9gmz4ko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T20:59:43.126143+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump says he was 'kidding' about Dana White press secretary offer",
-    "published": "Mon, 09 Nov 2026 08:49:17 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck0j0j87959eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "fighting"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T10:22:55.666663+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'Devastating message' as ANC records worst-ever result in South Africa election",
-    "published": "Sun, 08 Nov 2026 17:51:03 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwrkygrxp11mo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T10:22:55.666760+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "After knife-edge vote, New Zealand parties put off coalitions talks",
-    "published": "Mon, 09 Nov 2026 05:10:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqvgj2gjdn40o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T10:22:56.103769+00:00"
   }
 ]
