@@ -1,6 +1,98 @@
 [
   {
     "source": "BBC World",
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "published": "Thu, 17 Dec 2026 23:57:19 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.470854+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "published": "Thu, 17 Dec 2026 22:13:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.470974+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "A rare rebuke: Congress overrides Trump's veto on Epstein files bill",
+    "published": "Thu, 17 Dec 2026 21:41:01 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6vg2218y7zwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.727534+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "published": "Thu, 17 Dec 2026 22:53:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.727564+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Watch: Why is the US population growing at its lowest rate in history?",
+    "published": "Thu, 17 Dec 2026 22:41:04 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.727723+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Moment Senate votes to override Trump's veto of Epstein files bill",
+    "published": "Thu, 17 Dec 2026 19:41:17 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T23:58:34.727748+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
     "published": "Thu, 17 Dec 2026 18:26:09 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
@@ -8409,103 +8501,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-10T11:39:45.463905+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Disruption warning amid huge security operation in Dublin for EU meetings",
-    "published": "Tue, 10 Nov 2026 06:26:46 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxdd8vvll870o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.594470+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump says FBI investigating Nvidia boss's affair with alleged Chinese spy",
-    "published": "Tue, 10 Nov 2026 01:44:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7x7dpvym8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T03:27:19.490353+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine peace talks resume with 'some flexibility' by warring sides, US officials say",
-    "published": "Tue, 10 Nov 2026 00:09:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T03:27:19.490417+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Judge denies motion to dismiss Lindsay Clancy's murder case",
-    "published": "Mon, 09 Nov 2026 23:28:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l3le7q29vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T03:27:19.490536+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Dana White declines Trump’s offer to be White House press secretary",
-    "published": "Mon, 09 Nov 2026 22:46:27 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cwm2328pyy1jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T03:27:19.490677+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "The superpower battle over energy – and what it means for your bills",
-    "published": "Tue, 10 Nov 2026 00:08:28 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T03:27:19.490784+00:00"
   }
 ]
