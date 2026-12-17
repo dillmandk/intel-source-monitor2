@@ -1,6 +1,140 @@
 [
   {
     "source": "BBC World",
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "published": "Thu, 17 Dec 2026 05:13:55 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.480190+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "published": "Thu, 17 Dec 2026 06:22:05 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.480227+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+    "published": "Thu, 17 Dec 2026 09:14:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.480329+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+    "published": "Thu, 17 Dec 2026 07:52:54 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.480535+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+    "published": "Thu, 17 Dec 2026 03:28:01 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war",
+      "attack",
+      "attacks"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-17T10:08:24.614387+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canada links Iran to shootings at Toronto synagogues and US consulate",
+    "published": "Wed, 16 Dec 2026 21:26:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyw0ye0e1do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.614471+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Falling ceiling panel at G20 interrupts Australia prime minister's press conference",
+    "published": "Wed, 16 Dec 2026 19:39:48 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c5742p47dg9po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.614544+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Russia accused of using AI to lure foreigners into Ukraine war",
+    "published": "Wed, 16 Dec 2026 18:09:42 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war",
+      "fighting"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-17T10:08:24.809050+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
     "published": "Thu, 17 Dec 2026 00:30:57 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
@@ -8375,128 +8509,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-09T10:22:56.103769+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Aramco Tower hit in heart of Saudi capital as Houthis launch fresh strikes",
-    "published": "Sun, 08 Nov 2026 21:37:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly3mjx958eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-09T02:38:40.631258+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Trump says after midterms defeat his immigration crackdown was 'too tough'",
-    "published": "Mon, 09 Nov 2026 01:51:44 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmg476w7wnl2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T02:38:40.838053+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "One killed in Indonesia helicopter crash during firefighting operation",
-    "published": "Mon, 09 Nov 2026 02:07:38 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxnv0442ml6vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "fighting"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-09T02:38:41.076493+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Top House Democrat 'a hard yes' on impeaching Hegseth",
-    "published": "Sun, 08 Nov 2026 22:49:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cj4g1nwx39wno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-08T23:05:31.972433+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Iran executes three men for 'armed unrest' after January protests",
-    "published": "Sun, 08 Nov 2026 13:37:50 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckly0ex633ydo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-08T19:29:47.640127+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Footage shows derailed carriages after fatal train crash in Egypt",
-    "published": "Sun, 08 Nov 2026 16:05:57 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-08T19:29:47.640419+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Andy Burnham wants to get closer to the EU - but he shouldn't expect a smooth ride",
-    "published": "Sat, 07 Nov 2026 17:32:42 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwjdmm0z74plo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-08T14:57:19.659737+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel's president tasks opposition leader Eisenkot with forming government",
-    "published": "Sat, 07 Nov 2026 22:19:59 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmy8367lj5xlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-08T01:25:04.765257+00:00"
   }
 ]
