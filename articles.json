@@ -1,6 +1,22 @@
 [
   {
     "source": "BBC World",
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "published": "Fri, 18 Dec 2026 12:34:50 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T16:50:49.259470+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
     "published": "Fri, 18 Dec 2026 08:22:27 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
@@ -8479,24 +8495,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-10T18:52:10.709804+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "DR Congo sentences 66 soldiers to death for being 'cowards'",
-    "published": "Tue, 10 Nov 2026 08:39:05 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmreye1q3dnjo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "soldiers",
-      "army",
-      "war"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-10T11:39:45.390866+00:00"
   }
 ]
