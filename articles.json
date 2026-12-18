@@ -1,6 +1,87 @@
 [
   {
     "source": "BBC World",
+    "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+    "published": "Fri, 18 Dec 2026 08:22:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T11:15:32.985342+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+    "published": "Fri, 18 Dec 2026 10:55:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-18T11:15:32.985372+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "We have never seen this many cyber-attacks. This is why they're happening",
+    "published": "Fri, 18 Dec 2026 00:32:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T11:15:32.985411+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+    "published": "Fri, 18 Dec 2026 07:48:21 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T11:15:32.985440+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "published": "Fri, 18 Dec 2026 07:05:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T11:15:32.985480+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
     "published": "Fri, 18 Dec 2026 00:17:57 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
@@ -8417,87 +8498,5 @@
     "score": 40,
     "priority": "MEDIUM",
     "collected_at": "2026-11-10T11:39:45.390866+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israeli forces kill Palestinian boy in West Bank, health ministry says",
-    "published": "Tue, 10 Nov 2026 11:23:18 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqpvgv318yyeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "military",
-      "soldiers"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.390953+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
-    "published": "Tue, 10 Nov 2026 05:22:39 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.391025+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: Man smashes Chinese government building with excavator",
-    "published": "Tue, 10 Nov 2026 09:37:15 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ckp8g8p4myv8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.391186+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Polish unity on show as thousands join silent march for Krakow shooting victims",
-    "published": "Tue, 10 Nov 2026 05:38:53 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqkg5gm4nr4no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.391283+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Biden says Trump should carry weight of US Capitol riot 'to his grave' in new book",
-    "published": "Mon, 09 Nov 2026 20:53:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckly0yqwz925o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.463825+00:00"
   }
 ]
