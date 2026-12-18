@@ -1,6 +1,23 @@
 [
   {
     "source": "BBC World",
+    "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+    "published": "Fri, 18 Dec 2026 00:17:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T05:03:27.606431+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
     "published": "Thu, 17 Dec 2026 23:57:19 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
@@ -8482,24 +8499,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-10T11:39:45.463825+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Moment Republican Congressman introduces articles of impeachment against Pete Hegseth",
-    "published": "Mon, 09 Nov 2026 20:06:40 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cje3635ny101o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T11:39:45.463905+00:00"
   }
 ]
