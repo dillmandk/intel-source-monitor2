@@ -1,6 +1,24 @@
 [
   {
     "source": "BBC World",
+    "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+    "published": "Fri, 18 Dec 2026 19:55:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-18T21:01:14.333955+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Eight people die as floods hit Tanzania's main city",
     "published": "Fri, 18 Dec 2026 12:34:50 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
@@ -8479,21 +8497,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-10T18:52:10.709707+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Anthropic set for $1.3tn stock market debut despite 'catastrophic' AI warning",
-    "published": "Tue, 10 Nov 2026 17:56:12 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crpdgd723x2zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.709804+00:00"
   }
 ]
