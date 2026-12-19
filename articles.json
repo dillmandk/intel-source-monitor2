@@ -1,6 +1,22 @@
 [
   {
     "source": "BBC World",
+    "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "published": "Sat, 19 Dec 2026 03:10:23 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-19T05:39:49.110094+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
     "published": "Sat, 19 Dec 2026 00:25:50 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -8478,24 +8494,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-10T18:52:10.583207+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Inside devastated front-line city that Russia wants Ukraine to give up",
-    "published": "Tue, 10 Nov 2026 17:00:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq0memrywvzro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.583261+00:00"
   }
 ]
