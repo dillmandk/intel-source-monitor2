@@ -1,6 +1,43 @@
 [
   {
     "source": "BBC World",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "published": "Sat, 19 Dec 2026 19:12:38 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "weapon",
+      "weapons"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-19T19:41:12.029683+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "published": "Sat, 19 Dec 2026 15:59:59 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "terrorism"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [
+      "terrorism"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-19T19:41:12.029713+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "published": "Sat, 19 Dec 2026 15:05:05 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
@@ -8464,37 +8501,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-10T23:58:17.066874+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel's new parliament sworn in as leaders compete to form government",
-    "published": "Tue, 10 Nov 2026 17:03:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crd939lpzjp9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.582736+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "French wartime resistance heroine Solange Alexandre dies aged 104",
-    "published": "Tue, 10 Nov 2026 13:23:54 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cjdx3x7wg941o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.582819+00:00"
   }
 ]
