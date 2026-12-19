@@ -1,6 +1,22 @@
 [
   {
     "source": "BBC World",
+    "title": "US says thousands of Somali refugees could be deported",
+    "published": "Sat, 19 Dec 2026 07:27:23 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "terrorism"
+    ],
+    "locations": [],
+    "keywords": [
+      "terrorist"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-19T11:01:38.427003+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
     "published": "Sat, 19 Dec 2026 03:10:23 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
@@ -8480,19 +8496,5 @@
     "score": 40,
     "priority": "MEDIUM",
     "collected_at": "2026-11-10T18:52:10.583154+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'It's a farce': Hegseth's defiant response to impeachment effort",
-    "published": "Tue, 10 Nov 2026 15:40:43 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cwm24249dezmo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.583207+00:00"
   }
 ]
