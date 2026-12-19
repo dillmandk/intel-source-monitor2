@@ -1,6 +1,22 @@
 [
   {
     "source": "BBC World",
+    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "published": "Sat, 19 Dec 2026 00:25:50 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-19T00:27:10.356361+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
     "published": "Fri, 18 Dec 2026 19:55:02 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
@@ -8481,21 +8497,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-10T18:52:10.583261+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Hegseth: Impeachment effort is 'farce' and 'stunt'",
-    "published": "Tue, 10 Nov 2026 13:28:07 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cxj0l03ln8zpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-10T18:52:10.709707+00:00"
   }
 ]
