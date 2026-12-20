@@ -1,6 +1,53 @@
 [
   {
     "source": "BBC World",
+    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-20T17:51:05.167747+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+    "published": "Sun, 20 Dec 2026 13:11:23 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-20T17:51:05.167851+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "published": "Sun, 20 Dec 2026 16:23:27 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-20T17:51:05.168037+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Dozens injured as Israel anti-government protests turn violent",
     "published": "Sun, 20 Dec 2026 05:48:41 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -8449,57 +8496,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-11T05:57:20.746682+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US House blocks bid to impeach Defence Secretary Pete Hegseth, for now",
-    "published": "Wed, 11 Nov 2026 03:26:42 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxly4y5jzl0qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T05:57:20.746717+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'It can kill us': Kenyans fear impact of El Niño with floods predicted",
-    "published": "Wed, 11 Nov 2026 00:18:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy9y37z30vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T05:57:20.746766+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Headquarters of Haitian gang destroyed, El Salvador's president says",
-    "published": "Wed, 11 Nov 2026 02:47:59 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg2xdwnwezo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "military",
-      "troops",
-      "combat"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-11T05:57:20.746799+00:00"
   }
 ]
