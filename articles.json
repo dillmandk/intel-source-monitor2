@@ -1,6 +1,56 @@
 [
   {
     "source": "BBC World",
+    "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+    "published": "Sun, 20 Dec 2026 21:06:14 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-21T06:22:50.447321+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+    "published": "Mon, 21 Dec 2026 00:12:22 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "India",
+      "Pakistan"
+    ],
+    "keywords": [
+      "drone",
+      "drones"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-21T06:22:50.447365+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "We're optimistic about the new Spanish government",
+    "published": "Mon, 21 Dec 2026 00:27:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-21T06:22:50.447515+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "published": "Sun, 20 Dec 2026 15:50:30 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -8445,56 +8495,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-11T14:01:43.159657+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Analysis: Hegseth fights for his political life with appeal to Trump",
-    "published": "Tue, 10 Nov 2026 17:24:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwm232mnv11do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:43.159782+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Three Iran-backed suspects plotted attacks including RAF Fairford incident, US says",
-    "published": "Wed, 11 Nov 2026 01:01:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c3rryrryk59zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T05:57:20.746619+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US Army soldier suspected of spying for Russia arrested in UK",
-    "published": "Tue, 10 Nov 2026 20:20:04 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6d7q77xgw0vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "army"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T05:57:20.746682+00:00"
   }
 ]
