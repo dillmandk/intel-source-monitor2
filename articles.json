@@ -1,6 +1,113 @@
 [
   {
     "source": "BBC World",
+    "title": "European investigators to help Serbia establish cause of deadly explosion",
+    "published": "Mon, 21 Dec 2026 13:08:30 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone",
+      "attack",
+      "attacks"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-21T16:00:41.016653+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+    "published": "Mon, 21 Dec 2026 06:10:07 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-21T16:00:41.016876+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+    "published": "Mon, 21 Dec 2026 05:29:11 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "army",
+      "drone",
+      "attack",
+      "attacks"
+    ],
+    "score": 65,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-21T16:00:41.016956+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+    "published": "Mon, 21 Dec 2026 12:31:25 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-21T16:00:41.017021+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "published": "Mon, 21 Dec 2026 06:24:40 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "India",
+      "Pakistan"
+    ],
+    "keywords": [
+      "drone",
+      "drones"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-21T16:00:41.017054+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
+    "published": "Mon, 21 Dec 2026 09:00:45 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwln090q5o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "treaty"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-21T16:00:41.399664+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
     "published": "Sun, 20 Dec 2026 21:06:14 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
@@ -8395,105 +8502,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-11-11T14:01:42.968460+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Hundreds of Italian schools hit by threats in suspected bomb hoax",
-    "published": "Wed, 11 Nov 2026 12:30:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwz0k79pr8z2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:42.968493+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Kenya discharges last Ebola patient in major milestone towards virus-free status",
-    "published": "Wed, 11 Nov 2026 12:53:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9kzv0g0v7o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:42.968580+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Egyptian journalist's retrial adjourned as UN warns of 'assaults on press freedom'",
-    "published": "Wed, 11 Nov 2026 13:25:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmkg5jr59835o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:42.968642+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US warns Madagascar over growing military ties with Russia",
-    "published": "Wed, 11 Nov 2026 07:30:15 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crkgv58pknyeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "military",
-      "war"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:42.968667+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: Vinícius Jr's surprise message to boy who received prosthetic legs after Sudan drone strike",
-    "published": "Wed, 11 Nov 2026 09:28:36 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "drone",
-      "strike"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-11T14:01:42.968712+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Watch: BBC talks to Mississippi voters awaiting Senate result",
-    "published": "Wed, 11 Nov 2026 13:03:05 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/crvg2xex290no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T14:01:43.159657+00:00"
   }
 ]
