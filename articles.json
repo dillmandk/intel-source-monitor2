@@ -1,6 +1,117 @@
 [
   {
     "source": "BBC World",
+    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+    "published": "Tue, 22 Dec 2026 15:18:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "missile",
+      "attack",
+      "attacks",
+      "strike",
+      "strikes"
+    ],
+    "score": 100,
+    "priority": "HIGH",
+    "collected_at": "2026-12-22T18:03:09.951948+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "published": "Tue, 22 Dec 2026 14:07:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Iran",
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T18:03:09.952055+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Houthis and Yemen government trade blame after strike kills 17",
+    "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "missile",
+      "strike"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-22T18:03:09.952096+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "published": "Tue, 22 Dec 2026 12:47:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Iran",
+      "Iraq"
+    ],
+    "keywords": [
+      "drone",
+      "strike"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-22T18:03:09.952127+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "published": "Tue, 22 Dec 2026 17:24:24 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "diplomatic"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T18:03:09.952188+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Trump announces deal to sell Red Cross building to his library foundation",
+    "published": "Tue, 22 Dec 2026 17:49:16 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T18:03:09.952231+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
     "published": "Tue, 22 Dec 2026 06:54:51 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -8413,110 +8524,5 @@
     "score": 65,
     "priority": "MEDIUM",
     "collected_at": "2026-11-12T18:25:14.639467+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Millions of Ebola dollars missing with staff unpaid while virus spreads, charity says",
-    "published": "Thu, 12 Nov 2026 15:18:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx98757ymm6zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T18:25:14.639555+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Eight killed in Colombian air strike targeting Gulf Clan gang",
-    "published": "Thu, 12 Nov 2026 13:58:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3v3z10dno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T18:25:14.639637+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "British woman missing from cruise ship in Atlantic",
-    "published": "Thu, 12 Nov 2026 10:13:35 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0enrkwkklo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T18:25:14.639664+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israeli strike on Gaza hospital kills six Palestinians, health ministry says",
-    "published": "Thu, 12 Nov 2026 09:43:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "missile",
-      "war",
-      "strike"
-    ],
-    "score": 65,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-12T10:10:34.413459+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Nigeria's president launches re-election manifesto but can he regain voters' trust?",
-    "published": "Thu, 12 Nov 2026 00:36:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck5ynyw527wdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T02:26:35.739996+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Hegseth and team reprimanded by Army guard at solemn war memorial",
-    "published": "Wed, 11 Nov 2026 22:55:55 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg2r3dq7xno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "army",
-      "war"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T02:26:36.091224+00:00"
   }
 ]
