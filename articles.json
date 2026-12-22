@@ -1,6 +1,76 @@
 [
   {
     "source": "BBC World",
+    "title": "What we know about Ukraine's new ballistic missile",
+    "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "missile"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T23:00:21.896708+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Why are tensions high between the US and Cuba right now?",
+    "published": "Tue, 22 Dec 2026 21:44:53 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "sanctions"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T23:00:21.986760+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+    "published": "Tue, 22 Dec 2026 22:37:13 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T23:00:21.986879+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Alleged Serbian war criminal to be extradited from UK",
+    "published": "Tue, 22 Dec 2026 17:48:49 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T23:00:22.034635+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
     "published": "Tue, 22 Dec 2026 15:18:27 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
@@ -8442,87 +8512,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-13T03:41:42.713939+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Neither war nor peace in Tigray - is Ethiopia's latest conflict really over?",
-    "published": "Fri, 13 Nov 2026 00:20:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm3egjgvp794o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "army",
-      "war",
-      "fighting"
-    ],
-    "score": 45,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-13T03:41:42.714118+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian warship hit by Ukrainian drone in Gulf of Finland",
-    "published": "Thu, 12 Nov 2026 20:09:16 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmn0d33zz34zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone",
-      "drones",
-      "war",
-      "attack"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-12T23:47:47.763719+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine says military Starlink disrupted again as US envoys meet Putin in Moscow",
-    "published": "Thu, 12 Nov 2026 16:31:12 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T18:25:14.639419+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'We've got to run': Inside ruined Ukraine power plant under constant drone threat",
-    "published": "Thu, 12 Nov 2026 13:02:46 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm93rp3gxn6qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "missile",
-      "drone",
-      "strike"
-    ],
-    "score": 65,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-12T18:25:14.639467+00:00"
   }
 ]
