@@ -1,6 +1,109 @@
 [
   {
     "source": "BBC World",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "published": "Tue, 22 Dec 2026 06:54:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T11:16:54.578229+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "India bans foreigners from joining anti-government protests",
+    "published": "Tue, 22 Dec 2026 07:46:08 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T11:16:54.578304+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+    "published": "Mon, 21 Dec 2026 17:38:19 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T11:16:54.578393+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "published": "Tue, 22 Dec 2026 02:55:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T11:16:54.578425+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+    "published": "Tue, 22 Dec 2026 01:42:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "invasion"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-22T11:16:54.772841+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Winter storm threatens holiday travel in US",
+    "published": "Mon, 21 Dec 2026 18:03:26 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-22T11:16:54.773024+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Why Canada is asking citizens to keep cash on hand",
     "published": "Mon, 21 Dec 2026 23:02:47 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
@@ -8415,102 +8518,5 @@
     "score": 30,
     "priority": "LOW",
     "collected_at": "2026-11-12T02:26:36.091224+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Hegseth and advisers reprimanded by guard at Tomb of the Unknown Soldier",
-    "published": "Wed, 11 Nov 2026 21:43:35 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ck5y132yq1ymo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T02:26:36.091440+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "New Indian mega library rocked by scandal over 'AI-generated books'",
-    "published": "Wed, 11 Nov 2026 11:33:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c54gne3plvrxo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-12T02:26:36.515188+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Clashes erupt in Barcelona as thousands join Spain general strike",
-    "published": "Wed, 11 Nov 2026 20:52:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg25nypmrvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T21:23:00.528764+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russia-Ukraine talks turn to post-war security but end without breakthrough",
-    "published": "Wed, 11 Nov 2026 18:04:58 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck792we7zrz4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T21:23:00.528802+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US Treasury Secretary Scott Bessent relocated after alleged Iranian threats",
-    "published": "Wed, 11 Nov 2026 16:45:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqr7gr0010r2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T21:23:00.528829+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Indonesia's vice president resigns amid signs ruling alliance is fraying",
-    "published": "Wed, 11 Nov 2026 16:38:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmvgxgz87qqro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-11T21:23:00.528865+00:00"
   }
 ]
