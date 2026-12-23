@@ -1,6 +1,60 @@
 [
   {
     "source": "BBC World",
+    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "published": "Wed, 23 Dec 2026 16:02:19 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T17:31:16.269807+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "published": "Wed, 23 Dec 2026 16:54:36 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T17:31:16.269891+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+    "published": "Wed, 23 Dec 2026 14:08:12 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile",
+      "strike"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-23T17:31:16.270182+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "published": "Wed, 23 Dec 2026 06:15:28 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -8464,57 +8518,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-13T23:57:12.625403+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: How a server outage took down Microsoft Teams and Outlook",
-    "published": "Fri, 13 Nov 2026 11:43:27 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cqzjr903n01po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T18:47:00.646285+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Nvidia scandal fallout widens as Trump's treasury secretary blames cabinet colleague",
-    "published": "Fri, 13 Nov 2026 15:40:08 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2d1eg7zro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T18:47:00.646350+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "German spies handed new powers to tackle 'hybrid threats' from abroad",
-    "published": "Fri, 13 Nov 2026 15:42:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6jre3z03w4go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "terrorism"
-    ],
-    "locations": [],
-    "keywords": [
-      "combat",
-      "terrorism"
-    ],
-    "score": 45,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-13T18:47:00.646380+00:00"
   }
 ]
