@@ -1,5 +1,21 @@
 [
   {
+    "source": "BBC Europe",
+    "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+    "published": "Wed, 23 Dec 2026 18:27:54 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T22:11:55.501612+00:00"
+  },
+  {
     "source": "BBC World",
     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
     "published": "Wed, 23 Dec 2026 16:02:19 GMT",
@@ -8502,21 +8518,5 @@
     "score": 65,
     "priority": "MEDIUM",
     "collected_at": "2026-11-13T23:57:12.625303+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "What could El Niño mean for winter weather in the US and Canada?",
-    "published": "Fri, 13 Nov 2026 18:50:15 GMT",
-    "link": "https://www.bbc.co.uk/weather/articles/c6pvg22k2w2do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T23:57:12.625403+00:00"
   }
 ]
