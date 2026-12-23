@@ -1,5 +1,94 @@
 [
   {
+    "source": "BBC World",
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "published": "Wed, 23 Dec 2026 06:15:28 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Iran",
+      "Israel"
+    ],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T10:30:05.939395+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "published": "Wed, 23 Dec 2026 10:15:38 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-23T10:30:05.939450+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Inside Trump's $25m deal to buy American Red Cross building",
+    "published": "Tue, 22 Dec 2026 23:17:10 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T10:30:05.939829+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Why new US chip controls will be all but impossible to enforce",
+    "published": "Wed, 23 Dec 2026 09:57:01 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T10:30:06.065039+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Man fined €150 for early alarm clock in Austria",
+    "published": "Tue, 22 Dec 2026 11:07:35 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T10:30:06.326867+00:00"
+  },
+  {
     "source": "BBC Asia",
     "title": "Tensions mount on India-Bangladesh border as Sheikh Hasina vows return",
     "published": "Wed, 23 Dec 2026 01:18:57 GMT",
@@ -8427,87 +8516,5 @@
     "score": 45,
     "priority": "MEDIUM",
     "collected_at": "2026-11-13T18:47:00.646380+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Rosalía scoops historic third best album award at Latin Grammys",
-    "published": "Fri, 13 Nov 2026 11:38:54 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr3eg97eqde1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T18:47:00.646435+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "The polar vortex just broke a new record but experts aren't sure what it means for this winter's weather",
-    "published": "Fri, 13 Nov 2026 16:42:18 GMT",
-    "link": "https://www.bbc.co.uk/weather/articles/cwdd8dl7830go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T18:47:00.841655+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Russia hit by second car bomb in as many days as peace talks continue",
-    "published": "Fri, 13 Nov 2026 13:11:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3gnwl42eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T18:47:01.132132+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: How Microsoft services went down around the world",
-    "published": "Fri, 13 Nov 2026 07:18:17 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cwm2591k27e2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T11:38:09.941325+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks",
-    "published": "Fri, 13 Nov 2026 02:01:35 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T03:41:42.713197+00:00"
   }
 ]
