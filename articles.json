@@ -1,5 +1,37 @@
 [
   {
+    "source": "BBC Asia",
+    "title": "Tensions mount on India-Bangladesh border as Sheikh Hasina vows return",
+    "published": "Wed, 23 Dec 2026 01:18:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "India"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T03:16:12.850404+00:00"
+  },
+  {
+    "source": "BBC Asia",
+    "title": "UK calls for release of Jimmy Lai following reports of hospitalisation",
+    "published": "Wed, 23 Dec 2026 02:01:15 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-23T03:16:12.850439+00:00"
+  },
+  {
     "source": "BBC World",
     "title": "What we know about Ukraine's new ballistic missile",
     "published": "Tue, 22 Dec 2026 20:04:03 GMT",
@@ -8477,40 +8509,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-13T03:41:42.713197+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "North Korean hackers used fake video calls in $400m crypto hack, says FBI",
-    "published": "Fri, 13 Nov 2026 02:48:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj1ellpd70o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "cyber"
-    ],
-    "locations": [
-      "North Korea"
-    ],
-    "keywords": [
-      "hacker",
-      "hackers"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T03:41:42.713266+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Military cemetery decorum: The tradition behind Hegseth's Veterans Day reprimand",
-    "published": "Thu, 12 Nov 2026 23:42:52 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cv5y1309dg3go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T03:41:42.713939+00:00"
   }
 ]
