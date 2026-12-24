@@ -1,5 +1,39 @@
 [
   {
+    "source": "BBC World",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "published": "Wed, 23 Dec 2026 23:54:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [
+      "drone"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T02:46:57.506440+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "published": "Thu, 24 Dec 2026 01:46:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T02:46:57.506474+00:00"
+  },
+  {
     "source": "BBC Europe",
     "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
     "published": "Wed, 23 Dec 2026 18:27:54 GMT",
@@ -8481,42 +8515,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-14T06:05:16.130868+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "'Miracle on Mississippi' - All rescued after cruise ship hit by tanker in New Orleans",
-    "published": "Fri, 13 Nov 2026 23:40:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw20xmy0m5yyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-13T23:57:12.625237+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "US Air Force says it responded to 'suspected drones' over RAF Lakenheath",
-    "published": "Fri, 13 Nov 2026 22:12:33 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6jd75geegzyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [
-      "military",
-      "air force",
-      "drone",
-      "drones"
-    ],
-    "score": 65,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-13T23:57:12.625303+00:00"
   }
 ]
