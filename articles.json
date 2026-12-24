@@ -1,6 +1,72 @@
 [
   {
     "source": "BBC World",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "published": "Thu, 24 Dec 2026 15:31:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Pakistan"
+    ],
+    "keywords": [
+      "bombing"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T16:51:25.327012+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+    "published": "Thu, 24 Dec 2026 12:35:23 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "sanctions"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T16:51:25.327067+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why talk of US military action against Cuba is growing",
+    "published": "Thu, 24 Dec 2026 15:55:15 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T16:51:25.327315+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+    "published": "Thu, 24 Dec 2026 13:22:27 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T16:51:25.327342+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "published": "Thu, 24 Dec 2026 08:44:03 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
@@ -8450,72 +8516,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-14T13:27:21.171813+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Watch: Cruise ship overturns after collision with tanker in New Orleans",
-    "published": "Sat, 14 Nov 2026 11:30:10 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/ck4gn4y77m40o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T13:27:21.171951+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "What we know about the longest ground stop since 9/11",
-    "published": "Sat, 14 Nov 2026 03:45:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2wyvyr3zzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T06:05:16.130411+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump, Putin and Xi plan historic joint meeting in China next week, White House says",
-    "published": "Sat, 14 Nov 2026 05:52:31 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckz74jzpy18do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "weapon",
-      "weapons"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T06:05:16.130471+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Jojo the gorilla has spent his life alone. Can he finally find a companion?",
-    "published": "Sat, 14 Nov 2026 00:03:56 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwm2mn272nqlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T06:05:16.130831+00:00"
   }
 ]
