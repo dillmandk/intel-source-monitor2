@@ -1,6 +1,25 @@
 [
   {
     "source": "BBC World",
+    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+    "published": "Thu, 24 Dec 2026 08:44:03 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T09:31:41.907658+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "published": "Wed, 23 Dec 2026 23:54:02 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -8498,22 +8517,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-14T06:05:16.130831+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Arrested generals and a threatened VP: President's son fuels Ugandan succession fever",
-    "published": "Sat, 14 Nov 2026 00:03:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmlydy0xw45wo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T06:05:16.130868+00:00"
   }
 ]
