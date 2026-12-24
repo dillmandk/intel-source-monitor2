@@ -1,6 +1,125 @@
 [
   {
     "source": "BBC World",
+    "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "troops",
+      "attack",
+      "combat"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-24T21:55:02.225079+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "published": "Thu, 24 Dec 2026 21:22:33 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.225144+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Belgium's king uses Christmas message to call for end to political crisis",
+    "published": "Thu, 24 Dec 2026 16:58:08 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.225195+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+    "published": "Thu, 24 Dec 2026 19:53:56 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.225324+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+    "published": "Thu, 24 Dec 2026 18:08:52 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.225350+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war",
+      "attack"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.364061+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+    "published": "Thu, 24 Dec 2026 14:15:54 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Ukraine"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-24T21:55:02.620688+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
     "published": "Thu, 24 Dec 2026 15:31:12 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
@@ -8399,122 +8518,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-15T09:38:17.556323+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israel kills Hamas commander in strike on Gaza camp, officials say",
-    "published": "Sun, 15 Nov 2026 08:17:41 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqrkg4r6mg7xo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T09:38:17.556351+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Judo champion shakes up French  presidential race with surprise candidacy",
-    "published": "Sun, 15 Nov 2026 00:06:51 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6dj1e8wyykmo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T02:17:50.379309+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "New Orleans port sues tanker owners over cruise ship collision for $1m",
-    "published": "Sat, 14 Nov 2026 22:27:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwe89y2r5j20o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T22:49:41.571453+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Copper wire upgrade caused nationwide flight suspension, US transport secretary says",
-    "published": "Sat, 14 Nov 2026 17:16:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy9lynq4qno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T18:49:53.335107+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-    "published": "Sat, 14 Nov 2026 11:41:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2l312ylqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine",
-      "NATO"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T13:27:21.171650+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Hungarian authorities uncover $20m during probe of Orbán-era minister",
-    "published": "Sat, 14 Nov 2026 10:42:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckjwj03w4w0qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T13:27:21.171739+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Estonia bans Russian athletes as backlash intensifies",
-    "published": "Fri, 13 Nov 2026 17:54:33 GMT",
-    "link": "https://www.bbc.co.uk/sport/articles/cm4gn9lvlgy2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-14T13:27:21.171813+00:00"
   }
 ]
