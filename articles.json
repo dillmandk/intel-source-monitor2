@@ -1,6 +1,44 @@
 [
   {
     "source": "BBC World",
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "published": "Fri, 25 Dec 2026 13:03:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-25T16:47:06.160428+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "China warns of global economic chaos over US chip law",
+    "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-25T16:47:06.160493+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "published": "Thu, 24 Dec 2026 20:56:02 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
@@ -8488,35 +8526,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-11-15T16:37:06.542973+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Judge temporarily blocks Trump from closing Washington DC golf course for renovation",
-    "published": "Sun, 15 Nov 2026 03:21:04 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mn7l14y0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T09:38:17.556284+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Fifth Canadian soldier dies from injuries caused by large fire at military base",
-    "published": "Sun, 15 Nov 2026 09:26:37 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmrlgn4x2xw8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T09:38:17.556323+00:00"
   }
 ]
