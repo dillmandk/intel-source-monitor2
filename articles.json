@@ -1,6 +1,20 @@
 [
   {
     "source": "BBC World",
+    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+    "published": "Sat, 26 Dec 2026 18:27:47 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T19:29:42.902127+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "published": "Sat, 26 Dec 2026 13:50:26 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
@@ -8505,24 +8519,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-11-16T01:10:54.891344+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Canada bars Russia from Junior World Championships",
-    "published": "Sun, 15 Nov 2026 22:01:16 GMT",
-    "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/cqkgm0jgv4mdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T01:10:54.957523+00:00"
   }
 ]
