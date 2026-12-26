@@ -1,6 +1,44 @@
 [
   {
     "source": "BBC World",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "published": "Sat, 26 Dec 2026 21:38:10 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "military",
+      "attack",
+      "strike"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-26T22:59:16.423041+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "published": "Sat, 26 Dec 2026 21:21:45 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T22:59:16.471282+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
     "published": "Sat, 26 Dec 2026 18:27:47 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
@@ -8489,35 +8527,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-16T08:04:19.541787+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Wife of assassinated ex-Haitian leader registers for presidential election",
-    "published": "Mon, 16 Nov 2026 05:06:59 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy83432q1jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T08:04:19.541844+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Steering failure preceded New Orleans cruise ship collision, says NTSB",
-    "published": "Sun, 15 Nov 2026 22:57:27 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c65y131w1534o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T01:10:54.891344+00:00"
   }
 ]
