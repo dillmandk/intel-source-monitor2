@@ -1,6 +1,43 @@
 [
   {
     "source": "BBC World",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T15:12:45.720139+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "published": "Sat, 26 Dec 2026 08:34:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "soldiers",
+      "army",
+      "attack"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T15:12:45.720165+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Al Jazeera network banned from operating in Pakistan",
     "published": "Sat, 26 Dec 2026 07:05:51 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
@@ -8487,45 +8524,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-16T01:10:54.957523+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Is India rethinking its short-term military recruitment scheme?",
-    "published": "Mon, 16 Nov 2026 00:41:42 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c8ly0yr7wv1no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "India"
-    ],
-    "keywords": [
-      "military",
-      "soldiers"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T01:10:55.066933+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Zelensky urges US and Musk to lift Starlink restrictions and be on 'right side of history'",
-    "published": "Sun, 15 Nov 2026 19:32:39 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6m25zg88k45o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "attacks"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T21:18:10.108743+00:00"
   }
 ]
