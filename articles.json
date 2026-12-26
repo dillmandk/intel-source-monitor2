@@ -1,6 +1,54 @@
 [
   {
     "source": "BBC World",
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "published": "Sat, 26 Dec 2026 07:05:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "terrorism"
+    ],
+    "locations": [
+      "Pakistan"
+    ],
+    "keywords": [
+      "attack",
+      "militant"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T08:28:46.620329+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Japan's defence minister admits communication failures in soldier's death",
+    "published": "Sat, 26 Dec 2026 05:10:00 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T08:28:46.620366+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Rescuers search for survivors after deadly Ecuador landslides",
+    "published": "Sat, 26 Dec 2026 03:50:18 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-26T08:28:46.620452+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
     "published": "Fri, 25 Dec 2026 21:14:34 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -8479,56 +8527,5 @@
     "score": 35,
     "priority": "LOW",
     "collected_at": "2026-11-15T21:18:10.108743+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Czechs rally against plan to switch funding of public media",
-    "published": "Sun, 15 Nov 2026 21:03:40 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm8e0knr7604o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T21:18:10.108810+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Clothing factories shut in Bangladesh as workers strike over pay",
-    "published": "Sun, 15 Nov 2026 16:15:20 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx5y1pzr9604o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-15T21:18:10.108880+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Iran targets US military base in Bahrain with drone attack",
-    "published": "Sun, 15 Nov 2026 13:42:58 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqn4e2py48kwo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "military",
-      "drone",
-      "attack"
-    ],
-    "score": 45,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-15T16:37:06.542921+00:00"
   }
 ]
