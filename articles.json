@@ -1,6 +1,40 @@
 [
   {
     "source": "BBC World",
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "published": "Sun, 27 Dec 2026 20:57:47 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-27T20:58:09.838562+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "published": "Sun, 27 Dec 2026 16:40:24 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [
+      "military",
+      "strike"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2026-12-27T20:58:09.838819+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
     "published": "Sun, 27 Dec 2026 13:34:38 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
@@ -8487,43 +8521,5 @@
     "score": 75,
     "priority": "HIGH",
     "collected_at": "2026-11-16T18:28:47.141141+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Estonia to close Russia border crossings after attempted drone factory arson attack",
-    "published": "Mon, 16 Nov 2026 14:22:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqp83nk673reo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "drone",
-      "attack"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T18:28:47.141205+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "How Mississippi's new senator won in Trump's heartland - and what he will do next",
-    "published": "Sat, 14 Nov 2026 22:17:13 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/crpdwve24398o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "United States",
-      "NATO"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T18:28:47.293373+00:00"
   }
 ]
