@@ -1,6 +1,56 @@
 [
   {
     "source": "BBC World",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "published": "Sun, 27 Dec 2026 13:34:38 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-27T16:30:38.792135+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+    "published": "Sun, 27 Dec 2026 12:01:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "missile",
+      "fighting"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-27T16:30:38.792198+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+    "published": "Sun, 27 Dec 2026 07:58:57 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [
+      "Israel"
+    ],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-27T16:30:38.792390+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
     "published": "Sat, 26 Dec 2026 21:38:10 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -8475,57 +8525,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-16T18:28:47.293373+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Yemeni forces' retreat leaves Houthis in control of key area on coast of Red Sea waterway",
-    "published": "Mon, 16 Nov 2026 07:23:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "troops"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T08:04:19.541651+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-    "published": "Mon, 16 Nov 2026 03:09:49 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmpqr9j81888o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Australia"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T08:04:19.541741+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'You're going to win the war': Harry praises war veterans on surprise Ukraine visit",
-    "published": "Sun, 15 Nov 2026 22:00:13 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c60evn992jq8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-16T08:04:19.541787+00:00"
   }
 ]
