@@ -1,6 +1,142 @@
 [
   {
     "source": "BBC World",
+    "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+    "published": "Mon, 28 Dec 2026 14:47:15 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.648293+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why has the US launched an attack on Cuba?",
+    "published": "Mon, 28 Dec 2026 14:19:07 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.648324+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+    "published": "Mon, 28 Dec 2026 12:07:00 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone",
+      "drones",
+      "strike"
+    ],
+    "score": 60,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-28T18:51:59.648356+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+    "published": "Mon, 28 Dec 2026 09:35:35 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "strike"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.648382+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why has the US struck Cuba and what do we know so far?",
+    "published": "Mon, 28 Dec 2026 16:36:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.648408+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "published": "Mon, 28 Dec 2026 18:15:46 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "strike"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.789459+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
+    "published": "Mon, 28 Dec 2026 14:45:48 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T18:51:59.789497+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+    "published": "Mon, 28 Dec 2026 18:31:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-28T18:51:59.789530+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
     "published": "Sun, 27 Dec 2026 23:05:52 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
@@ -8387,141 +8523,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-17T19:25:44.655371+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Why always him? The rise and fall of Balotelli",
-    "published": "Tue, 17 Nov 2026 06:15:43 GMT",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cvgxvg4v981o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "strike"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.655537+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Will Infantino feel he's already won as Fifa challengers are revealed?",
-    "published": "Tue, 17 Nov 2026 10:32:07 GMT",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c8wy53z3ygypo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.655561+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Crimean Bridge badly damaged as Zelensky hails 'unprecedented' attack by Ukraine",
-    "published": "Tue, 17 Nov 2026 10:34:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.671078+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ukraine accuses Russia of targeting rescue operation after 'double-tap' strike kills 72",
-    "published": "Tue, 17 Nov 2026 05:59:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c30rk8x5g80qo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "strike",
-      "strikes"
-    ],
-    "score": 55,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-17T10:40:22.671128+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Japan sends up jets after alleged Russian incursion of its airspace",
-    "published": "Tue, 17 Nov 2026 07:44:17 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c60evw20qe47o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia",
-      "South Korea",
-      "Taiwan"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.671216+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Mozambique opposition leader faces trial over deadly 2024 election unrest",
-    "published": "Tue, 17 Nov 2026 09:20:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vl1l6z2po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.671245+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "OpenAI sued by California over Hugging Face attack",
-    "published": "Mon, 16 Nov 2026 23:12:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4xv2mxglo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.671267+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Will President Trump meet Kim Jong Un?",
-    "published": "Tue, 17 Nov 2026 10:13:27 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c6grew79p7qdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China",
-      "North Korea"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.671314+00:00"
   }
 ]
