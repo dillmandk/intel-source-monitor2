@@ -1,5 +1,37 @@
 [
   {
+    "source": "BBC US & Canada",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "published": "Sun, 27 Dec 2026 22:57:46 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "China"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T00:54:30.497561+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "published": "Sun, 27 Dec 2026 21:44:15 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T00:54:30.497611+00:00"
+  },
+  {
     "source": "BBC World",
     "title": "Serbia's student-led movement declares victory in presidential election",
     "published": "Sun, 27 Dec 2026 20:57:47 GMT",
@@ -8482,44 +8514,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-17T10:40:22.723653+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "Imran Khan seeks urgent medical care fearing he 'may not return alive'",
-    "published": "Tue, 17 Nov 2026 01:26:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr894xq5yeyko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Pakistan"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T02:01:54.759715+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Landmark Crimea bridge hit as Russia reports biggest Ukrainian drone attack of war",
-    "published": "Mon, 16 Nov 2026 14:58:12 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckx27v6dpjz0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone",
-      "drones",
-      "war",
-      "attack"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-16T18:28:47.141141+00:00"
   }
 ]
