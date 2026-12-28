@@ -1,5 +1,44 @@
 [
   {
+    "source": "BBC World",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "published": "Sun, 27 Dec 2026 23:05:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "missile",
+      "missiles",
+      "strike"
+    ],
+    "score": 70,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-28T07:55:43.854600+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "published": "Mon, 28 Dec 2026 01:13:42 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-28T07:55:43.854663+00:00"
+  },
+  {
     "source": "BBC US & Canada",
     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
     "published": "Sun, 27 Dec 2026 22:57:46 GMT",
@@ -8484,35 +8523,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-17T10:40:22.671314+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Customers report service outages at major US banks",
-    "published": "Tue, 17 Nov 2026 00:18:01 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cj752wvqneq6o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.723606+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Vance says he will decide 'sometime next year' about 2028 US presidential run",
-    "published": "Tue, 17 Nov 2026 03:07:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgr9m41engo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T10:40:22.723653+00:00"
   }
 ]
