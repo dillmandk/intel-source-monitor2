@@ -1,6 +1,141 @@
 [
   {
     "source": "BBC World",
+    "title": "US strike on Havana in maps and images",
+    "published": "Tue, 29 Dec 2026 13:34:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:51.839642+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "published": "Tue, 29 Dec 2026 16:44:33 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:51.840031+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "How we got here: 7 moments that explain US-Cuba relations",
+    "published": "Mon, 28 Dec 2026 19:52:02 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:51.840061+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "How the rivalry between the US and Cuba began",
+    "published": "Tue, 29 Dec 2026 15:02:48 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:51.840193+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
+    "published": "Tue, 29 Dec 2026 15:03:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [
+      "military",
+      "strike",
+      "strikes"
+    ],
+    "score": 50,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T17:35:51.952847+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Do the US strikes on Cuba violate international law?",
+    "published": "Mon, 28 Dec 2026 22:38:29 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6x22xm7ngzzo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T17:35:51.953136+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "What questions are still unanswered after US strike on Cuba?",
+    "published": "Mon, 28 Dec 2026 16:36:21 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cw988y75y2qqo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:51.953193+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+    "published": "Tue, 29 Dec 2026 05:48:49 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T17:35:52.162321+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Putin admits Russian cruise missile entered Finnish airspace",
     "published": "Mon, 28 Dec 2026 20:03:17 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
@@ -8385,149 +8520,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-18T09:31:31.908732+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Pakistani man sentenced to 27 years for Iran-backed plot to kill Trump",
-    "published": "Wed, 18 Nov 2026 02:29:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm15ezz8n394o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Iran",
-      "Pakistan"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T09:31:31.958629+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "The EU that Burnham is eyeing up is very different to the one Britain left",
-    "published": "Wed, 18 Nov 2026 00:39:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq4gn3109pzgo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T09:31:32.021644+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian military plane crashes, killing all 19 on board",
-    "published": "Tue, 17 Nov 2026 21:06:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw8085rykkmgo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T01:50:01.303312+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "American soldier arrested by UK police on suspicion of spying taken into US military custody",
-    "published": "Tue, 17 Nov 2026 22:46:30 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6x284ez38vdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "United States"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T01:50:01.303374+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "William and Kate celebrate Earthshot Prize winners in Mumbai",
-    "published": "Tue, 17 Nov 2026 18:20:36 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqlykve012d1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T01:50:01.303399+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "How the attack on Crimean Bridge unfolded",
-    "published": "Tue, 17 Nov 2026 15:38:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crz9dgz28zwdo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302508+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump lands in Asia ahead of talks with Russian and Chinese presidents",
-    "published": "Tue, 17 Nov 2026 12:54:32 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crq5vlxxx32no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302549+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Palestinian woman, 72, shot dead by Israeli settlers in West Bank, health ministry says",
-    "published": "Tue, 17 Nov 2026 15:36:11 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqrlg377638yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "military",
-      "attack"
-    ],
-    "score": 25,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302589+00:00"
   }
 ]
