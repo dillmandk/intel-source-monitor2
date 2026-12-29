@@ -1,6 +1,118 @@
 [
   {
     "source": "BBC World",
+    "title": "Putin admits Russian cruise missile entered Finnish airspace",
+    "published": "Mon, 28 Dec 2026 20:03:17 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "missile"
+    ],
+    "score": 25,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T09:46:19.794052+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "published": "Tue, 29 Dec 2026 05:11:42 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war",
+      "fighting"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T09:46:19.794097+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+    "published": "Tue, 29 Dec 2026 01:01:47 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "strike",
+      "strikes"
+    ],
+    "score": 50,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T09:46:19.794342+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+    "published": "Tue, 29 Dec 2026 02:49:28 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "drone",
+      "drones",
+      "weapon",
+      "weapons"
+    ],
+    "score": 80,
+    "priority": "HIGH",
+    "collected_at": "2026-12-29T09:46:19.794473+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Watch: People elated and dancing in Miami's Little Havana",
+    "published": "Tue, 29 Dec 2026 08:06:39 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T09:46:19.913600+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "What Russia thinks of US strikes on Cuba",
+    "published": "Mon, 28 Dec 2026 15:26:43 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T09:46:20.205461+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
     "published": "Mon, 28 Dec 2026 14:47:15 GMT",
     "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
@@ -8417,111 +8529,5 @@
     "score": 25,
     "priority": "LOW",
     "collected_at": "2026-11-17T19:25:44.302589+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'It was really scary': Mother describes sheltering during Russia strikes on Kyiv bridge",
-    "published": "Tue, 17 Nov 2026 17:19:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq7825234lgmo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-17T19:25:44.302619+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Nvidia partner Megaspeed being investigated by US government over chip exports",
-    "published": "Tue, 17 Nov 2026 11:17:32 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302657+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump says US taking 'very seriously' any Iranian plot against Washington",
-    "published": "Tue, 17 Nov 2026 17:37:04 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq808vzd3nnpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302701+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "UK sanctions firms over Israeli West Bank settlements",
-    "published": "Tue, 17 Nov 2026 18:27:27 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "sanctions"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302727+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "BBC reports from Kyiv bridge hit by Russian attack",
-    "published": "Tue, 17 Nov 2026 15:54:15 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cmlywvww3pzlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "attack",
-      "strike"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.302772+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Who to watch in Spain's election race",
-    "published": "Tue, 17 Nov 2026 18:13:45 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-17T19:25:44.655371+00:00"
   }
 ]
