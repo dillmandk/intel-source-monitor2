@@ -1,6 +1,62 @@
 [
   {
     "source": "BBC World",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "published": "Tue, 29 Dec 2026 20:40:58 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "China"
+    ],
+    "keywords": [
+      "attack",
+      "strike"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-29T22:51:04.761673+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "published": "Tue, 29 Dec 2026 21:34:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T22:51:04.761715+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
+    "published": "Tue, 29 Dec 2026 19:03:56 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "United States"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-29T22:51:05.390510+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "US strike on Havana in maps and images",
     "published": "Tue, 29 Dec 2026 13:34:52 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
@@ -8476,49 +8532,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-18T18:23:54.756298+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Rubio says US not 'under systemic attack' after series of tech outages",
-    "published": "Wed, 18 Nov 2026 04:57:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/crkgvxxwpwz2o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T09:31:31.908557+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Democrats win Alaska Senate race two weeks after midterms counting began",
-    "published": "Wed, 18 Nov 2026 07:00:25 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqev3v2ygzlvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T09:31:31.908600+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Ghana's new $60m presidential jet sparks public outrage",
-    "published": "Wed, 18 Nov 2026 09:27:51 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck792dez8dp3o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T09:31:31.908732+00:00"
   }
 ]
