@@ -1,6 +1,23 @@
 [
   {
     "source": "BBC World",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "published": "Wed, 30 Dec 2026 03:05:57 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T03:23:50.914289+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
     "published": "Tue, 29 Dec 2026 20:40:58 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
@@ -8516,21 +8533,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-18T18:23:54.704348+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "Why Carney is looking to China as Canada's car industry comes under US pressure",
-    "published": "Wed, 18 Nov 2026 14:35:18 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xlz09ye0o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T18:23:54.756298+00:00"
   }
 ]
