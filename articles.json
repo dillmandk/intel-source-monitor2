@@ -1,6 +1,102 @@
 [
   {
     "source": "BBC World",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "published": "Wed, 30 Dec 2026 16:12:12 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 65,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T18:29:42.360866+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+    "published": "Wed, 30 Dec 2026 17:35:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T18:29:42.360909+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+    "published": "Wed, 30 Dec 2026 17:46:28 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "attack",
+      "attacks",
+      "strike",
+      "strikes"
+    ],
+    "score": 75,
+    "priority": "HIGH",
+    "collected_at": "2026-12-30T18:29:42.360936+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "published": "Wed, 30 Dec 2026 15:35:16 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T18:29:42.360967+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+    "published": "Wed, 30 Dec 2026 13:02:34 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "drone",
+      "drones"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T18:29:42.361178+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
     "published": "Wed, 30 Dec 2026 07:09:20 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
@@ -8426,99 +8522,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-19T08:00:28.405892+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Crimean Bridge attacked again, Russia says",
-    "published": "Thu, 19 Nov 2026 07:32:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm879dqn3e1jo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "attack"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T08:00:28.405992+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Trump says he and Putin have a 'great relationship' at meeting",
-    "published": "Thu, 19 Nov 2026 06:52:54 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cm4gn31yn0x9o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "China"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T08:00:28.985793+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Israeli military launches rare ground operation in Gaza beyond Yellow Line",
-    "published": "Wed, 18 Nov 2026 22:34:56 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw8r7510degno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Israel",
-      "Palestinian Territories"
-    ],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T00:40:46.364128+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian man accused of spying on US tech defence company that assists Ukraine",
-    "published": "Wed, 18 Nov 2026 23:28:03 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cq20xg80ly47o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T00:40:46.364160+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Inside the old gas pipeline where Ukraine is fighting an underground war with Russia",
-    "published": "Wed, 18 Nov 2026 17:00:40 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone",
-      "drones",
-      "war",
-      "fighting"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-18T18:23:54.703742+00:00"
   }
 ]
