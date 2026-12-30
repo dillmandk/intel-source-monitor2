@@ -1,6 +1,92 @@
 [
   {
     "source": "BBC World",
+    "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+    "published": "Wed, 30 Dec 2026 07:09:20 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T11:10:11.400873+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "published": "Wed, 30 Dec 2026 06:10:02 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T11:10:11.401084+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+    "published": "Wed, 30 Dec 2026 03:31:51 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T11:10:11.401176+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+    "published": "Tue, 29 Dec 2026 18:35:25 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "attack",
+      "strike"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T11:10:11.401208+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
+    "published": "Tue, 29 Dec 2026 23:54:28 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T11:10:11.439769+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "published": "Wed, 30 Dec 2026 03:05:57 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -8434,104 +8520,5 @@
     "score": 75,
     "priority": "HIGH",
     "collected_at": "2026-11-18T18:23:54.703742+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-    "published": "Wed, 18 Nov 2026 17:00:04 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "troops",
-      "drone",
-      "drones",
-      "fighting"
-    ],
-    "score": 70,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-18T18:23:54.703780+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Kuwait says it repelled first Iranian attack in two months after US strikes island",
-    "published": "Wed, 18 Nov 2026 13:04:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Iran"
-    ],
-    "keywords": [
-      "attack",
-      "strike",
-      "strikes"
-    ],
-    "score": 55,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-18T18:23:54.703837+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "British hacker who stole $11m through text message scheme jailed for six years in US",
-    "published": "Wed, 18 Nov 2026 09:28:35 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm87987w1qz5o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "cyber"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "keywords": [
-      "hacker"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T18:23:54.703980+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Irishman charged with destroying US military aircraft with axe",
-    "published": "Wed, 18 Nov 2026 02:00:37 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwd01jjl5zzzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "military",
-      "war"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T18:23:54.704110+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Steve Rosenberg: Historic talks with Xi and Trump are a coup for Putin",
-    "published": "Wed, 18 Nov 2026 10:53:21 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c9n70gd320mpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine",
-      "China"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-18T18:23:54.704348+00:00"
   }
 ]
