@@ -1,6 +1,117 @@
 [
   {
     "source": "BBC World",
+    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "published": "Wed, 30 Dec 2026 21:03:27 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T23:58:19.060661+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "published": "Wed, 30 Dec 2026 19:17:46 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "attack"
+    ],
+    "score": 15,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T23:58:19.060831+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: On the ground in Cuba after US strikes",
+    "published": "Wed, 30 Dec 2026 19:59:03 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone",
+      "war",
+      "attack",
+      "strike",
+      "strikes"
+    ],
+    "score": 95,
+    "priority": "HIGH",
+    "collected_at": "2026-12-30T23:58:19.061013+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+    "published": "Wed, 30 Dec 2026 21:25:52 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military"
+    ],
+    "locations": [
+      "Taiwan"
+    ],
+    "keywords": [
+      "military"
+    ],
+    "score": 10,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T23:58:19.201891+00:00"
+  },
+  {
+    "source": "BBC US & Canada",
+    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+    "published": "Wed, 30 Dec 2026 21:31:57 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2026-12-30T23:58:19.202125+00:00"
+  },
+  {
+    "source": "BBC Europe",
+    "title": "Ukrainians hope for respite ahead of new year ceasefire",
+    "published": "Wed, 30 Dec 2026 18:33:47 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-30T23:58:19.444288+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
     "published": "Wed, 30 Dec 2026 16:12:12 GMT",
     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
@@ -8428,99 +8539,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-19T23:44:22.867772+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Myanmar committed genocide against Rohingya minority, top UN court rules",
-    "published": "Thu, 19 Nov 2026 16:55:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c804wzp20ddvo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T17:20:51.021538+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trump, Putin and Xi release 'peace declaration' after historic meeting",
-    "published": "Thu, 19 Nov 2026 15:23:34 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T17:20:51.021584+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Venezuela signs military deal with US less than a year after Maduro's removal",
-    "published": "Thu, 19 Nov 2026 13:31:23 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy8pyqlq5vo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "military"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T17:20:51.021627+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Florida pastor found guilty over role in assassination of Haitian president",
-    "published": "Thu, 19 Nov 2026 11:44:57 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cm702q0lg50po?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T17:20:51.021741+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'Frustrated' - Democrats remain a divided party despite winning big in midterms",
-    "published": "Thu, 19 Nov 2026 11:43:06 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6174edpp5e8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T17:20:51.022225+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "This is a remarkable diplomatic moment for China's Xi - but it comes with pitfalls",
-    "published": "Thu, 19 Nov 2026 04:42:52 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr9d75we51j1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "diplomatic"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T08:00:28.405892+00:00"
   }
 ]
