@@ -1,6 +1,60 @@
 [
   {
     "source": "BBC World",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "war",
+      "strike",
+      "strikes",
+      "combat"
+    ],
+    "score": 75,
+    "priority": "HIGH",
+    "collected_at": "2026-12-31T14:27:00.394787+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "strike",
+      "strikes",
+      "airstrike"
+    ],
+    "score": 65,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-31T14:27:00.394867+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Former Liberia vice-president ordered back to prison over drug charges",
+    "published": "Thu, 31 Dec 2026 06:48:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2026-12-31T14:27:00.394966+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
     "published": "Thu, 31 Dec 2026 01:52:39 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
@@ -8486,61 +8540,5 @@
     "score": 35,
     "priority": "LOW",
     "collected_at": "2026-11-20T13:29:44.093936+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-    "published": "Fri, 20 Nov 2026 12:56:48 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "military",
-      "missile",
-      "war"
-    ],
-    "score": 55,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-20T13:29:44.093971+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Why Canada is embracing AI data centres while the US pushes back",
-    "published": "Fri, 20 Nov 2026 00:13:24 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2q223z1jlo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "tank"
-    ],
-    "score": 15,
-    "priority": "LOW",
-    "collected_at": "2026-11-20T04:24:08.854778+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "US army warns detonation of unstable explosives will create toxic plume",
-    "published": "Fri, 20 Nov 2026 01:27:27 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmlye2334wlyo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [],
-    "keywords": [
-      "army",
-      "war"
-    ],
-    "score": 30,
-    "priority": "LOW",
-    "collected_at": "2026-11-20T04:24:09.119656+00:00"
   }
 ]
