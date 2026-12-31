@@ -1,6 +1,46 @@
 [
   {
     "source": "BBC World",
+    "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+    "published": "Thu, 31 Dec 2026 01:52:39 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "cyber"
+    ],
+    "locations": [
+      "Australia"
+    ],
+    "keywords": [
+      "attack",
+      "hacker",
+      "hackers"
+    ],
+    "score": 45,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-31T06:00:37.353678+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "published": "Thu, 31 Dec 2026 04:03:45 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "drone",
+      "attack",
+      "strike"
+    ],
+    "score": 55,
+    "priority": "MEDIUM",
+    "collected_at": "2026-12-31T06:00:37.353740+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
     "published": "Wed, 30 Dec 2026 21:03:27 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -8502,42 +8542,5 @@
     "score": 30,
     "priority": "LOW",
     "collected_at": "2026-11-20T04:24:09.119656+00:00"
-  },
-  {
-    "source": "BBC Asia",
-    "title": "China issues Mount Fuji warning as family of missing climber offers reward",
-    "published": "Fri, 20 Nov 2026 04:13:22 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c61wr088jnzzo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "China"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-20T04:24:09.409369+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
-    "published": "Thu, 19 Nov 2026 21:21:43 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-19T23:44:22.867772+00:00"
   }
 ]
