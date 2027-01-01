@@ -1,6 +1,67 @@
 [
   {
     "source": "BBC World",
+    "title": "Inside Havana shipyard targeted by US strikes",
+    "published": "Fri, 01 Jan 2027 17:12:38 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "strike",
+      "strikes"
+    ],
+    "score": 50,
+    "priority": "MEDIUM",
+    "collected_at": "2027-01-01T22:56:02.853619+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "military",
+      "drone",
+      "drones",
+      "strike",
+      "strikes",
+      "offensive"
+    ],
+    "score": 100,
+    "priority": "HIGH",
+    "collected_at": "2027-01-01T22:56:02.853664+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "published": "Fri, 01 Jan 2027 20:52:08 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2027-01-01T22:56:02.853774+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
     "published": "Fri, 01 Jan 2027 16:22:45 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
@@ -8487,63 +8548,5 @@
     "score": 0,
     "priority": "LOW",
     "collected_at": "2026-11-22T02:36:13.045914+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Russia-bound ship attacked in Gulf of Finland",
-    "published": "Sat, 21 Nov 2026 19:20:22 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "drone",
-      "attack"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-21T22:27:57.498597+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Lock of former US President George Washington's hair sells for $4,000",
-    "published": "Sat, 21 Nov 2026 22:01:19 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cwe9k23dpz0do?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-21T22:27:57.498694+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-    "published": "Sat, 21 Nov 2026 13:17:38 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "attacks",
-      "strike",
-      "strikes"
-    ],
-    "score": 75,
-    "priority": "HIGH",
-    "collected_at": "2026-11-21T17:40:30.605751+00:00"
   }
 ]
