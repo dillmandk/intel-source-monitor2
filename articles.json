@@ -1,6 +1,45 @@
 [
   {
     "source": "BBC World",
+    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+    "published": "Fri, 01 Jan 2027 16:22:45 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Israel",
+      "Palestinian Territories"
+    ],
+    "keywords": [
+      "attack",
+      "attacks"
+    ],
+    "score": 35,
+    "priority": "LOW",
+    "collected_at": "2027-01-01T17:43:35.561346+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+    "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia"
+    ],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2027-01-01T17:43:35.561754+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
     "published": "Fri, 01 Jan 2027 06:13:43 GMT",
     "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
@@ -8506,40 +8545,5 @@
     "score": 75,
     "priority": "HIGH",
     "collected_at": "2026-11-21T17:40:30.605751+00:00"
-  },
-  {
-    "source": "BBC Europe",
-    "title": "Wes Streeting calls Putin a 'cold-blooded killer' as he meets Zelensky in Kyiv",
-    "published": "Sat, 21 Nov 2026 16:16:29 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cqevrddp91z8o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "political"
-    ],
-    "locations": [
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-21T17:40:31.084007+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Trafalgar Square Christmas tree felled in Norway",
-    "published": "Sat, 21 Nov 2026 08:10:03 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cx8dv4327dnpo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "United Kingdom"
-    ],
-    "keywords": [
-      "war"
-    ],
-    "score": 20,
-    "priority": "LOW",
-    "collected_at": "2026-11-21T10:18:17.087352+00:00"
   }
 ]
