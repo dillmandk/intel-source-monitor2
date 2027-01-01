@@ -1,6 +1,26 @@
 [
   {
     "source": "BBC World",
+    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "published": "Fri, 01 Jan 2027 06:13:43 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2027-01-01T09:35:19.345881+00:00"
+  },
+  {
+    "source": "BBC World",
     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
     "published": "Thu, 31 Dec 2026 23:49:15 GMT",
     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -8521,22 +8541,5 @@
     "score": 20,
     "priority": "LOW",
     "collected_at": "2026-11-21T10:18:17.087352+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Denmark accuses Russia of plotting to assassinate US-Ukrainian rapper",
-    "published": "Fri, 20 Nov 2026 21:57:07 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-21T02:46:49.767833+00:00"
   }
 ]
