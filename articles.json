@@ -1,5 +1,106 @@
 [
   {
+    "source": "BBC World",
+    "title": "What we know about US and Israel's latest strikes on Iran",
+    "published": "Sat, 02 Jan 2027 09:33:32 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Iran",
+      "Israel"
+    ],
+    "keywords": [
+      "strike",
+      "strikes"
+    ],
+    "score": 40,
+    "priority": "MEDIUM",
+    "collected_at": "2027-01-02T10:38:15.932874+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "published": "Sat, 02 Jan 2027 03:28:53 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict",
+      "political"
+    ],
+    "locations": [
+      "Iran"
+    ],
+    "keywords": [
+      "military",
+      "war"
+    ],
+    "score": 30,
+    "priority": "LOW",
+    "collected_at": "2027-01-02T10:38:15.932910+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "published": "Sat, 02 Jan 2027 06:53:12 GMT",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "military",
+      "conflict"
+    ],
+    "locations": [
+      "Iran",
+      "Israel"
+    ],
+    "keywords": [
+      "missile",
+      "drone",
+      "strike",
+      "strikes"
+    ],
+    "score": 85,
+    "priority": "HIGH",
+    "collected_at": "2027-01-02T10:38:15.932933+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "published": "Sat, 02 Jan 2027 06:01:22 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [
+      "Russia",
+      "Ukraine"
+    ],
+    "keywords": [
+      "war",
+      "strike",
+      "invasion"
+    ],
+    "score": 70,
+    "priority": "MEDIUM",
+    "collected_at": "2027-01-02T10:38:15.933044+00:00"
+  },
+  {
+    "source": "BBC World",
+    "title": "How Pepsi lost its fizz in the soda wars",
+    "published": "Sat, 02 Jan 2027 01:07:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "conflict"
+    ],
+    "locations": [],
+    "keywords": [
+      "war"
+    ],
+    "score": 20,
+    "priority": "LOW",
+    "collected_at": "2027-01-02T10:38:15.933523+00:00"
+  },
+  {
     "source": "BBC Asia",
     "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
     "published": "Sat, 02 Jan 2027 02:33:52 GMT",
@@ -8457,96 +8558,5 @@
     "score": 15,
     "priority": "LOW",
     "collected_at": "2026-11-23T14:27:30.750869+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-    "published": "Mon, 23 Nov 2026 02:37:02 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "attack",
-      "strike"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-23T03:59:52.605692+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Burnham to tell MPs 'landmark' EU deal could make next decade 'much better'",
-    "published": "Sun, 22 Nov 2026 22:49:10 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cmde1dy82lepo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-23T03:59:52.605744+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-    "published": "Sun, 22 Nov 2026 22:37:43 GMT",
-    "link": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "conflict"
-    ],
-    "locations": [
-      "Russia",
-      "Ukraine"
-    ],
-    "keywords": [
-      "strike",
-      "strikes"
-    ],
-    "score": 40,
-    "priority": "MEDIUM",
-    "collected_at": "2026-11-22T23:31:24.229807+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-    "published": "Sun, 22 Nov 2026 17:16:47 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military",
-      "conflict",
-      "political"
-    ],
-    "locations": [
-      "Russia"
-    ],
-    "keywords": [
-      "drone",
-      "attack"
-    ],
-    "score": 35,
-    "priority": "LOW",
-    "collected_at": "2026-11-22T17:56:25.328003+00:00"
-  },
-  {
-    "source": "BBC US & Canada",
-    "title": "US Army to detonate tonnes of unstable explosives in Iowa despite court order",
-    "published": "Sun, 22 Nov 2026 17:54:29 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrx764gdxo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "military"
-    ],
-    "locations": [],
-    "keywords": [
-      "army"
-    ],
-    "score": 10,
-    "priority": "LOW",
-    "collected_at": "2026-11-22T17:56:25.376807+00:00"
   }
 ]
