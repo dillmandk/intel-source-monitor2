@@ -1,5 +1,19 @@
 [
   {
+    "source": "BBC Asia",
+    "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+    "published": "Sat, 02 Jan 2027 02:33:52 GMT",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+    "categories": [
+      "political"
+    ],
+    "locations": [],
+    "keywords": [],
+    "score": 0,
+    "priority": "LOW",
+    "collected_at": "2027-01-02T03:16:55.234766+00:00"
+  },
+  {
     "source": "BBC World",
     "title": "Inside Havana shipyard targeted by US strikes",
     "published": "Fri, 01 Jan 2027 17:12:38 GMT",
@@ -8534,19 +8548,5 @@
     "score": 10,
     "priority": "LOW",
     "collected_at": "2026-11-22T17:56:25.376807+00:00"
-  },
-  {
-    "source": "BBC World",
-    "title": "Nigerian youth have shown their power in the past - why aren't they shaping this election?",
-    "published": "Sun, 22 Nov 2026 00:10:37 GMT",
-    "link": "https://www.bbc.co.uk/news/articles/ck4g174n020eo?at_medium=RSS&at_campaign=rss",
-    "categories": [
-      "political"
-    ],
-    "locations": [],
-    "keywords": [],
-    "score": 0,
-    "priority": "LOW",
-    "collected_at": "2026-11-22T02:36:13.045914+00:00"
   }
 ]
